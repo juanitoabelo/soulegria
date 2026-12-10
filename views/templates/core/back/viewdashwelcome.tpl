@@ -1,0 +1,185 @@
+
+  {*include file="/core/back/viewtodolist.tpl"*}
+
+<div class="p-y-lg"></div>
+
+  <div class="title-bar">
+    <h1 class="title-bar-title mgb2" style="overflow: visible;">
+      <span class="d-ib">Analytics</span>
+    </h1>
+    <p class="title-bar-description mgt0 mgb10">
+      <span class="fntsz13">Authenticate to access your Analytics</span>
+    </p>
+  </div>
+
+  <div>
+	  {literal}
+		<script>
+			(function(w,d,s,g,js,fs){
+				g=w.gapi||(w.gapi={});g.analytics={q:[],ready:function(f){this.q.push(f);}};
+				js=d.createElement(s);fs=d.getElementsByTagName(s)[0];
+				js.src='https://apis.google.com/js/platform.js';
+				fs.parentNode.insertBefore(js,fs);js.onload=function(){g.load('analytics');};
+			}(window,document,'script'));
+		</script>
+	  {/literal}
+
+	  <div class="row">
+		  <div class="col-md-12">
+		  	<div id="embed-api-auth-container"></div>
+		  </div>
+		  <div class="col-md-6">
+		  	<div  id="chart-container"></div>
+		  </div>
+		  <div class="col-md-6">
+		  	<div  id="chart-container-2"></div>
+		  </div>
+		  <div class="col-md-12">
+		  	<div class="ViewSelector" id="view-selector-container"></div>
+		  </div>
+	  </div>
+
+	  {literal}
+		<style type="text/css">
+			.ViewSelector,.ViewSelector2{display:block}.ViewSelector2-item,.ViewSelector table{display:block;margin-bottom:1em;width:100%}.ViewSelector2-item>label,.ViewSelector td:first-child{font-weight:700;margin:0 .25em .25em 0;display:block}.ViewSelector2-item>select{width:100%}.ViewSelector table,.ViewSelector tbody,.ViewSelector td,.ViewSelector tr{display:block}.ViewSelector table{height:auto!important}.ViewSelector table,.ViewSelector td{width:auto!important}.ViewSelector td:last-child *{display:block;text-align:left}.ViewSelector td:last-child>div{font-weight:400;margin:0}.ViewSelector2--stacked,.ViewSelector--stacked{display:block;margin:0;width:auto}.ViewSelector2--stacked .ViewSelector2-item,.ViewSelector--stacked table{margin-left:0}.u-visuallyHidden{border:0!important;clip:rect(1px,1px,1px,1px)!important;height:1px!important;overflow:hidden!important;padding:0!important;position:absolute!important;width:1px!important}.u-hidden{display:none}.u-block{display:block}.u-spaceDouble{margin:0 0 3em}@media (min-width:570px){.ViewSelector,.ViewSelector2{display:-webkit-box;display:-ms-flexbox;display:flex;margin:0 0 -1em -1em;width:calc(100% + 1em)}.ViewSelector2-item,.ViewSelector table{-webkit-box-flex:1;-ms-flex:1 1 calc(100%/3 - 1em);flex:1 1 calc(100%/3 - 1em);margin-left:1em}.u-md-hidden{display:none}.u-md-block{display:block}}@media (min-width:420px){.u-sm-hidden{display:none}.u-sm-block{display:block}}@media (min-width:1024px){.u-lg-hidden{display:none}.u-lg-block{display:block}}
+		</style>
+
+		<script type="text/javascript">
+			gapi.analytics.ready(function() {
+				/**
+				* Authorize the user immediately if the user has already granted access.
+				* If no access has been created, render an authorize button inside the
+				* element with the ID "embed-api-auth-container".
+				*/
+				gapi.analytics.auth.authorize({
+					container: 'embed-api-auth-container',
+					clientid: '{/literal}{$AnalyticsAPIID}{literal}'
+				});
+				/**
+				* Create a new ViewSelector instance to be rendered inside of an
+				* element with the id "view-selector-container".
+				*/
+				var viewSelector = new gapi.analytics.ViewSelector({
+					container: 'view-selector-container'
+				});
+				// Render the view selector to the page.
+				viewSelector.execute();
+				/**
+				* Create a new DataChart instance with the given query parameters
+				* and Google chart options. It will be rendered inside an element
+				* with the id "chart-container".
+				*/
+				var dataChart = new gapi.analytics.googleCharts.DataChart({
+					query: {
+						metrics: 'ga:sessions',
+						dimensions: 'ga:date',
+						'start-date': '30daysAgo',
+						'end-date': 'yesterday'
+					},
+					chart: {
+						container: 'chart-container',
+						type: 'LINE',
+						options: {
+							width: '100%'
+						}
+					}
+				});
+				var dataChart2 = new gapi.analytics.googleCharts.DataChart({
+					query: {
+						metrics: 'ga:sessions',
+						dimensions: 'ga:country',
+						'start-date': '30daysAgo',
+						'end-date': 'yesterday',
+						'max-results': 6,
+						sort: '-ga:sessions'
+					},
+					chart: {
+						container: 'chart-container-2',
+						type: 'PIE',
+						options: {
+							width: '100%',
+							pieHole: 4/9
+						}
+					}
+				});
+				/**
+				* Render the dataChart on the page whenever a new view is selected.
+				*/
+				viewSelector.on('change', function(ids) {
+					dataChart.set({query: {ids: ids}}).execute();
+					dataChart2.set({query: {ids: ids}}).execute();
+				});
+			});
+		</script>
+	  {/literal}
+  </div>
+
+  <div class="p-y-lg"></div>
+
+  <div class="title-bar">
+    <h1 class="title-bar-title mgb2" style="overflow: visible;">
+      <span class="d-ib">Create/Add Content</span>
+    </h1>
+    <p class="title-bar-description mgt0 mgb10">
+      <span class="fntsz13">This is where you create content that will flourish online</span>
+    </p>
+  </div>
+
+  <div class="row gutter-xs">
+    <div class="dashButtons">
+      <a href="{$PageAdminPage}&dji=ZG9IZWxwZXIoIlZpZXdBZGRQYWdlIiwiUGFnZSIsIm91dGVyX2NvbnRlbnQiLDEsIiIsMCk7" class="dashButton btn btn-danger">Create a Page <i class="fa fa-plus" aria-hidden="true"></i></a>
+    </div>
+    <div class="dashButtons">
+      <a href="{$SearchArticleAdminPage}&dji=ZG9IZWxwZXIoIlZpZXdBZGRBcnRpY2xlIiwiU2VhcmNoQXJ0aWNsZSIsIm91dGVyX2NvbnRlbnQiLDEsIiIsMCk7" class="dashButton btn btn-danger">Create an Article <i class="fa fa-plus" aria-hidden="true"></i></a>
+    </div>
+    <div class="dashButtons">
+      <a href="{$SearchAdminPage}topicgroup/&dji=ZG9IZWxwZXIoIkFkZFRvcGljR3JvdXBGb3JtIiwiU2VhcmNoTGlzdGluZyIsIm91dGVyX2NvbnRlbnQiLDEsIiIsMCk7" class="dashButton btn btn-danger">Create a Topic Page <i class="fa fa-plus" aria-hidden="true"></i></a>
+    </div>
+    <div class="dashButtons">
+      <a href="{$SearchAdminPage}topic/&dji=ZG9IZWxwZXIoIkFkZFRvcGljRm9ybSIsIlNlYXJjaExpc3RpbmciLCJvdXRlcl9jb250ZW50IiwxLCIiLDApOw==" class="dashButton btn btn-danger">Create a SubTopic Page <i class="fa fa-plus" aria-hidden="true"></i></a>
+    </div>
+    <div class="dashButtons">
+      <a href="{$CategoryAdminPage}&dji=ZG9IZWxwZXIoIkFkZENhdEZvcm0iLCJTZWFyY2hDYXRlZ29yeSIsIm91dGVyX2NvbnRlbnQiLDEsIiIsMCk7" class="dashButton btn btn-danger">Create a GeoCategory <i class="fa fa-plus" aria-hidden="true"></i></a>
+    </div>
+    <div class="dashButtons">
+      <a href="{$RegionAdminPage}&dji=ZG9IZWxwZXIoIkFkZFJlZ2lvbkZvcm0iLCJSZWdpb24iLCJvdXRlcl9jb250ZW50IiwxLCIiLDApOw==" class="dashButton btn btn-danger">Create a New Region <i class="fa fa-plus" aria-hidden="true"></i></a>
+    </div>
+    <div class="dashButtons">
+      <a href="{$FeedAdminPage}&dji=ZG9IZWxwZXIoIlZpZXdBZGRGZWVkIiwiRmVlZCIsIm91dGVyX2NvbnRlbnQiLDEsIiIsMCk7" class="dashButton btn btn-danger">Create a Section <i class="fa fa-plus" aria-hidden="true"></i></a>
+    </div>
+    <div class="dashButtons">
+      <a href="{$UserPage}&dji=ZG9IZWxwZXIoIkFkZFVzZXJGb3JtIiwiVXNlciIsIm91dGVyX2NvbnRlbnQiLDEsIiIsMCk7" class="dashButton btn btn-danger">Add a New User <i class="fa fa-plus" aria-hidden="true"></i></a>
+    </div>
+  </div>
+
+  <div class="p-y-lg"></div>
+
+  <div class="title-bar">
+    <h1 class="title-bar-title mgb2">
+      <span class="d-ib">Administration</span>
+    </h1>
+    <p class="title-bar-description mgt0 mgb10">
+      <span class="fntsz13">Change/update your profile page, add scripts or styles to the site, or view your keywords for content development.</span>
+    </p>
+  </div>
+
+  <div class="row gutter-xs">
+    {if $permissions.userpage == 1}
+    <div class="dashButtons">
+      <a href="{$UserPage}" class="dashButton btn btn-default">Manage Users <i class="fa fa-caret-right" aria-hidden="true"></i></a>
+    </div>
+    <div class="dashButtons">
+      <a href="{$UserPage}&dji=ZG9IZWxwZXIoIkFkZFVzZXJGb3JtIiwiVXNlciIsIm91dGVyX2NvbnRlbnQiLDEsIiIsMCk7" class="dashButton btn btn-default">Add a User <i class="fa fa-caret-right" aria-hidden="true"></i></a>
+    </div>
+    {/if}
+    {if $GoogleSheetsContentPlan != ''}
+    <div class="dashButtons">
+      <a href="{$GoogleSheetsContentPlan}" class="dashButton btn btn-default" target="_blank">View Content Plan <i class="fa fa-caret-right" aria-hidden="true"></i></a>
+    </div>
+    {/if}
+    {if $GoogleSheetsKeywordsLink != ''}
+    <div class="dashButtons">
+      <a href="{$GoogleSheetsKeywordsLink}" class="dashButton btn btn-default" target="_blank">View My Keywords <i class="fa fa-caret-right" aria-hidden="true"></i></a>
+    </div>
+    {/if}
+  </div>

@@ -1,0 +1,20 @@
+/*----- CANOPY CUSTOM CSS -----*/
+
+/*----- Header Top/Bottom Height Settings -----*/
+body{
+--header_top_inner_height:48px;
+--header_bot_inner_height:52px;
+--header_padding_t:1.2rem;
+--header_padding_b:1.2rem;
+--header_top_height:calc(var(--header_top_inner_height));
+--header_bot_height:calc( var(--header_bot_inner_height) + (var(--header_padding_t) + var(--header_padding_b)) );
+--header_height:calc( var(--header_top_height) + var(--header_bot_height) );
+--above_fold_height:calc(100vh - var(--header_height) );
+}
+@media (min-width:992px){body{--header_bot_inner_height:43px}}
+#header-top .navbar{min-height:var(--header_top_height);padding-top:0;padding-bottom:0}
+#header-top .navbar-nav .nav-item .nav-link{border-bottom:0!important;padding-top:1.25rem;padding-bottom:1.25rem}
+#header-main .navbar{min-height:var(--header_bot_height)}
+/*----- FIXED-TOP SETTINGS -----*/
+header.fixed-top .slide-up{margin-top:calc(var(--header_top_height) * -1)}
+header.fixed-top #header-top{-webkit-transition:margin-top .5s linear;-o-transition:margin-top .5s linear;transition:margin-top .5s linear}

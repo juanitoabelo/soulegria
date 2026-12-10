@@ -1,0 +1,76 @@
+/*\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\
+  GEOCAT PAGE CSS FOR CANOPY
+//////////////////////////////////*/
+#page-header.geocat{margin-bottom:4rem}
+#page-header.geocat h2{font-size:2.8rem;text-transform:capitalize;line-height:1.2;color:#fff;margin:0 auto 1.5rem}
+#page-header.geocat .maha-crumbs{font-size:1.5rem;color:#999;margin:0 auto .5rem}
+#page-header.geocat .maha-crumbs a:hover,
+#page-header.geocat .maha-crumbs a:focus{color:#999}
+#page-header.geocat .maha-crumbs span.current #parent,
+#page-header.geocat .maha-crumbs span.current #state,
+#page-header.geocat .maha-crumbs span.current #city{font-style:italic;padding-left:.3rem}
+#page-content.geocat h1{font-size:2.8rem;font-weight:600;line-height:1.2;margin-bottom:2.5rem}
+#page-content.geocat h1::after{display:block;width:30%;border-bottom:2px solid #bababa;padding-top:.6rem;content:""}
+#page-content.geocat .tabs.style-2 .nav-tabs>li{min-width:50%;max-width:50%;text-align:center;margin-top:.1rem;margin-bottom:.1rem}
+#page-content.geocat .tabs.style-2 .nav-tabs{margin-bottom:3rem}
+#page-content.geocat .tab-content{margin:3rem auto}
+#page-content.geocat .nav-tabs>li>a#left,#page-content.geocat .nav-tabs>li>a#right{border-top:1px solid #eee;border-bottom:1px solid #ddd}
+.geocat a#left{border-left:1px solid #eee}
+.geocat a#right{border-right:1px solid #eee}
+#page-content.geocat .widgetwrap{margin:0 auto 2rem}
+
+.entry-content{margin:4rem auto 0}
+.ja-content-main{margin:0 auto 3rem}
+.search-breadcrumbs{font-size:1.7rem;font-weight:400;margin-bottom:.8rem}
+.thelist{font-weight:400}
+.thelist a{color:#337ab7}
+.thelist a:hover{color:#444}
+.indented{margin:.6rem 0 0 .6rem}
+.ln-letters{overflow:hidden}
+.ln-letters a{font-size:1.4rem;display:block;float:left;padding:.2rem .6rem;border:1px solid silver;border-right:none;text-decoration:none}
+.ln-letters a.ln-last{border-right:1px solid silver}
+.ln-letters a:hover,.ln-letters a.ln-selected{background-color:#eaeaea}
+.ln-letters a.ln-disabled{color:#ccc}
+.ln-letter-count{text-align:center;font-size:.8em;line-height:1;margin-bottom:.3rem;color:#369}
+#stateList-nav .ln-letters a, #cityList-nav .ln-letters a{font-weight:600;border:none;border-top:1px solid #95989A;color:#000}
+#stateList-nav .ln-letters a.ln-last, #cityList-nav .ln-letters a.ln-last{border-right:none}
+#stateList-nav .ln-letters a:hover, #stateList-nav .ln-letters a.ln-selected, #cityList-nav .ln-letters a:hover, #cityList-nav .ln-letters a.ln-selected{border-top:1px solid #000;background-color:#95989A;color:#fff!important}
+#stateList-nav .ln-letters a.ln-disabled, #cityList-nav .ln-letters a.ln-disabled{font-weight:400;color:#95989A}
+#stateList-nav .ln-letters a.ln-disabled:hover, #cityList-nav .ln-letters a.ln-disabled:hover{color:#fff}
+#stateList-nav .ln-letter-count, #cityList-nav .ln-letter-count{color:#000}
+#stateList li, #cityList li{color:#95989A;margin:0 auto;}
+#stateList li a, #cityList li a{color:#337ab7;text-decoration:none}
+#stateList li a:hover, #cityList li a:hover{color:#000;text-decoration:underline}
+.demoRegion{background-color:rgba(238,238,238,0.8);padding:0 .6rem}
+.demoRegionCityAlt{background-color:rgba(159,159,159,.15);padding:0 .6rem}
+.demoRegionCityStat{background-color:rgba(255,255,255,1);padding:0 .6rem}
+.demoRegionCityN{background-color:rgba(161,85,231,0.18);padding:0 .6rem}
+.demoRegionCityS{background-color:rgba(214,50,50,0.1);padding:0 .6rem}
+.demoRegionCityE{background-color:rgba(241,156,50,0.25);padding:0 .6rem}
+.demoRegionCityW{background-color:rgba(253,255,61,0.3);padding:0 .6rem}
+.demoRegionCityC{background-color:rgba(119,199,119,0.2);padding:0 .6rem}
+
+.faHlp,.faTxt,.faImg{display:inline-block;font-family:"Font Awesome 5 Pro","Font Awesome 5 Brands",FontAwesome;font-style:normal;-webkit-font-variant-ligatures:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;font-stretch:normal;font-size:inherit;text-rendering:auto;line-height:1;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+.geocat .blog-article-details i[class*="fa-"]{cursor:pointer}
+.geocat .blog-article-details i[class*="fa-"]:not([class*="iPosition"]){font-size:1.8rem;color:#31b0d5;left:.5rem;bottom:.5rem}
+.geocat .blog-article-details h1,
+.geocat .blog-article-details h2,
+.geocat .blog-article-details h3{position:relative}
+.geocat .blog-article-details h1 i[class*="fa-"]:not([class*="iPosition"]),
+.geocat .blog-article-details h2 i[class*="fa-"]:not([class*="iPosition"]),
+.geocat .blog-article-details h3 i[class*="fa-"]:not([class*="iPosition"]){font-size:2.2rem;bottom:.75rem}
+.geocat .blog-article-details a.fa-question-circle{font-size:1.8rem;color:#449d44;bottom:.25rem}
+.geocat .blog-article-details a+i[class*="fa-"]:not([class*="iPosition"]){left:-.25rem;bottom:.75rem}
+.geocat .blog-article-details i[class*="iPosition"]{position:absolute!important;font-size:1.8rem;color:#fff;background-color:#31b0d5;top:0rem;right:0rem;padding:.6rem;z-index:2}
+.geocat .blog-article-details i.iPositionFull{font-size:2.2rem}
+.geocat .blog-article-details i.iPositionLeft{right:unset;left:0rem}
+.geocat .faTxt,.geocat .faImg{display:none}
+
+/**-----* geocat links sidebar nav *-----**/
+.geocat_links_wrapper{padding:0;margin:0 auto 4rem;z-index:1}
+.geocat_links_wrapper h4{width:100%;position:relative;font-size:2.4rem;font-weight:500;line-height:1.2;border-bottom:1px solid;margin-bottom:1.5rem;padding-bottom:.2rem}
+.geocat_links_wrapper a{display:block;position:relative;font-size:1.6rem;font-weight:600;line-height:1.2;color:#063b78;border-bottom:1px solid #ccc;padding:1rem .4rem .8rem .8rem;margin:0;-webkit-transition:all .3s;-o-transition:all .3s;transition:all .3s}
+.geocat_links_wrapper a:first-of-type{border-top:1px solid #ccc}
+.geocat_links_wrapper a::after{position:relative;font-family:"FontAwesome";top:0;margin-left:-1rem;-webkit-transition:all .3s;-o-transition:all .3s;transition:all .3s;content:"\f0da";opacity:0}
+.geocat_links_wrapper a:hover{text-decoration:none;background-color:#f2f2f2}
+.geocat_links_wrapper a:hover::after{margin-left:.6rem;opacity:1}

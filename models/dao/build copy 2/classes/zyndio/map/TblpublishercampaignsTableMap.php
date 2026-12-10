@@ -1,0 +1,55 @@
+<?php
+
+
+
+/**
+ * This class defines the structure of the 'tblPublisherCampaigns' table.
+ *
+ *
+ *
+ * This map class is used by Propel to do runtime db structure discovery.
+ * For example, the createSelectSql() method checks the type of a given column used in an
+ * ORDER BY clause to know whether it needs to apply SQL to make the ORDER BY case-insensitive
+ * (i.e. if it's a text column type).
+ *
+ * @package    propel.generator.zyndio.map
+ */
+class TblpublishercampaignsTableMap extends TableMap {
+
+	/**
+	 * The (dot-path) name of this class
+	 */
+	const CLASS_NAME = 'zyndio.map.TblpublishercampaignsTableMap';
+
+	/**
+	 * Initialize the table attributes, columns and validators
+	 * Relations are not initialized by this method since they are lazy loaded
+	 *
+	 * @return     void
+	 * @throws     PropelException
+	 */
+	public function initialize()
+	{
+	  // attributes
+		$this->setName('tblPublisherCampaigns');
+		$this->setPhpName('Tblpublishercampaigns');
+		$this->setClassname('Tblpublishercampaigns');
+		$this->setPackage('zyndio');
+		$this->setUseIdGenerator(true);
+		// columns
+		$this->addPrimaryKey('PUBLISHERCAMPAIGNID', 'PublisherCampaignID', 'INTEGER', true, null, null);
+		$this->addColumn('PUBLISHERID', 'PublisherID', 'INTEGER', false, null, null);
+		$this->addColumn('CAMPAIGNID', 'CampaignID', 'INTEGER', false, null, null);
+		$this->addColumn('LANDINGPAGEID', 'LandingPageID', 'INTEGER', false, null, null);
+		$this->addColumn('CREATEDDATE', 'CreatedDate', 'TIMESTAMP', false, null, null);
+		// validators
+	} // initialize()
+
+	/**
+	 * Build the RelationMap objects for this table relationships
+	 */
+	public function buildRelations()
+	{
+	} // buildRelations()
+
+} // TblpublishercampaignsTableMap

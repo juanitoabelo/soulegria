@@ -1,0 +1,461 @@
+body {
+ background: #2b6691 url('../images/bg-header.png') repeat-x;
+ margin: 0px;
+ padding: 0px;
+ text-align: center;
+ font-family: arial;
+ font-size: 12px;
+}  
+
+#whitebg {
+ background: #fff;   
+ width: 780px;
+ padding:0px;  
+ margin: 0px;
+}
+
+#container {
+ width: 812px;
+ margin: 21px auto;
+ padding: 0px;   
+ text-align: left;
+}
+
+#cap {
+ width: 812px;
+ height: 18px;
+ background: url('../images/content-cap.png') no-repeat;    
+ margin: 0px;
+ padding: 0px;
+}
+
+#foot {
+ width: 812px;
+ height: 19px;
+ background: url('../images/content-foot.png') no-repeat;    
+ margin: 0px;
+ padding: 0px;
+}
+
+#content {
+ width: 780px;
+ padding: 0px 16px;
+ background: url('../images/content-bg.png') repeat-y;
+
+}
+
+#header {
+ position: relative;
+ width: 780px;
+ height: 52px;
+ margin: 0px 0px 13px 0px;   
+}
+
+#header .secure_payment_website_for_box {
+ width: 158px;
+ padding: 10px 15px 0px 60px;
+ height: 44px;
+ background: url('../images/secure_site_for.png') no-repeat;   
+ position: absolute;
+ right: 0px;
+ top: 0px;
+}
+
+#header .secure_payment_website_for {
+ font-size: 11px;   
+}
+
+#header .secure_payment_website_for_name {
+ font-size: 11px;   
+ font-weight: bold;
+}
+
+#subheader {
+ width: 770px;
+ height: 22px;
+ background: url('../images/header-bar-bg.png') no-repeat;   
+ text-align: right;
+ padding: 3px 10px 0px 0px; 
+}
+
+#subheader h3 {
+ color: #fff;    
+ font-size: 16px;
+ text-transform: uppercase;
+ margin: 0px;
+}
+
+#subcontent {
+ width: 780px;
+ /*background: #f6f6f6;*/
+ background: #fff;  
+}
+
+#subcontent h1 {
+ font-size: 15px;
+ margin: 7px 0px 5px 8px;;   
+ float: left; 
+}
+
+#subcontent h2 {
+ font-size: 12px;
+ text-transform: uppercase;
+ margin: 8px 8px 5px 0px;
+ float: right; 
+ color: #b9b8b8;
+}
+
+
+
+#subfooter {
+ width: 780px;
+ height: 25px;
+ background: url('../images/footer-bar-bg.png') no-repeat;   
+ padding: 0px; 
+}
+
+.clear {
+ clear: both;
+ height: 0px;
+ width: 0px;   
+}
+
+
+/* HOMEPAGE SPECIFIC STYLES */
+
+
+#splash_left_container {
+ float: left;
+ width: 532px;
+ margin-right: 10px;
+ padding: 1px; 
+}
+#splash_left_container2 {
+ margin-right: 10px;
+ padding: 1px; 
+}
+#splash_left { 
+ background: #efefef url('../images/splashbox_bg.png') repeat-x;  
+ width: 512px;
+ padding: 10px;  
+ margin:0px;
+ position: relative;
+}
+
+#splash_left2 { 
+ background: #efefef url('../images/splashbox_bg.png') repeat-x;  
+ padding: 10px;  
+ margin:0px;
+}
+#splash_left p { 
+ margin: 0px 0px 10px 0px;  
+}
+
+#splash_right_container {
+ float: left;
+ width: 230px;
+ height: 491px;
+ background-color:#EFEFEF;
+ padding: 1px;  
+}
+
+#splash_right { 
+ background: #efefef url('../images/splashbox_bg.png') repeat-x;  
+ width: 230px;
+
+ padding-top: 30px;  
+ margin:0px; 
+}
+
+.splashbox {
+ border: 1px solid #b9b8b8;
+ background: #fff;
+ padding: 1px;    
+}
+
+.splash_diagram {
+ margin-top: 30px;   
+ margin-left: 5px;
+}
+
+.splash_phone_prompt {
+ text-align: center;
+ margin-top: 60px;
+ font-weight: bold;   
+}
+
+#credentials {
+ width: 113px;
+ text-align: center;
+ margin: 0px auto;
+ padding-top: 0px;
+}
+
+#credentials .mcafee {
+ width: 114px;
+ height: 57px;   
+ margin-bottom: 19px;
+ padding-top: 10px;
+}
+
+#credentials .verisign {
+ width: 114px;
+ height: 67px;   
+ margin-bottom: 9px;
+ padding: 0px;
+}
+
+#credentials .aboutlink {
+ font-size: 7px;   
+ color: #000;
+ font-weight: bold;
+ text-decoration: none;
+ text-transform: uppercase;
+}
+
+#credentials .aboutlink:hover {
+ text-decoration: underline;
+}
+
+.included h4 {
+ font-size: 11px;
+}
+
+.included {
+ font-size: 11px;
+ margin: 30px 7px;
+}
+
+.included_list {
+ width: 200px;   
+ margin: 10px auto 0px auto;
+}
+
+#copyright {
+ text-align: center;  
+ margin-top: 16px; 
+ font-weight: 600;  
+}
+
+#copyright a, #copyright a:visited {
+ color: #000074;   
+}
+
+
+#copyright .copyrightlinks {
+ text-align: center;  
+ font-size: 11px;
+ font-weight: normal;
+}
+
+
+
+
+/* PAYMENT PAGE SPECIFIC STYLES */
+
+#order_overview {
+ width: 780px;   
+ border-collapse: collapse;
+}
+
+#order_overview td {
+ background: #fff;
+ padding: 7px;
+ vertical-align: top;  
+}
+
+#order_overview thead td {
+ background: #8a8a8a;
+ padding: 7px 10px 0px 10px;
+ height: 23px;
+ font-size: 14px;
+ color: #fff;
+ font-weight: 500;
+}
+
+#order_overview tbody td {
+ border-bottom: 1px solid #f6f6f6;  
+ font-size: 13px;   
+}
+
+#order_overview .itemname {
+ padding-left: 20px;
+ font-weight: bold;
+ border-right: 1px solid #f6f6f6; 
+ width: 552px; 
+}
+
+#order_overview .immediateaccess {
+ font-weight: normal;   
+ width: 552px;
+}
+
+#order_overview .itemprice {
+ text-align: right;
+ font-weight: bold;  
+  width: 228px;    
+}
+
+#order_summary td {
+ text-align: right;   
+ padding: 0px 0px 7px 7px;
+ font-size: 13px;
+}
+
+#order_summary .payment_display {
+ font-size: 17px;  
+ font-weight: bold; 
+}
+
+#order_summary .payment_disclaimer {
+ padding: 0px;
+ font-size: 11px;
+}
+
+.payment_row {
+ background: #efefef;
+ border: none;    
+}
+
+.total_container {    
+    float: right;
+    font-weight: normal;
+}
+
+.total_left {
+ float: left;  
+ width: 80px; 
+ text-align: right;
+}
+
+.payment_container {
+ font-size: 16px;
+ font-weight: bold;   
+}
+
+.total_right {
+ float: left;
+ width: 121px;   
+}
+
+
+
+.payment_heading {
+ width: 700px;
+ margin-bottom: 5px;  
+ float: left; 
+ font-size: 19px;
+ margin-bottom: 5px;
+ margin-top: 10px;
+ margin-left: 5px;
+}
+
+.paywith_heading {
+ font-size: 16px;
+ border-bottom: 1px solid #b9b8b8;
+ padding-bottom: 5px;
+ margin-top: 0px;
+}
+
+#payment_form input {
+ width: 254px; 
+ border: 1px solid #aeaeae;  
+}
+
+
+#payment_form td {
+ padding: 4px 0px;   
+}
+
+#payment_form .payment_prompt {
+ padding-right: 10px;
+}
+
+#payment_form .contryselect {
+ width: 259px;   
+}
+
+#payment_form .cvv {
+ width: 40px; 
+ margin-right: 10px;  
+}
+
+#payment_form .cvv_explanation {
+ font-size: 11px;   
+}
+
+#splash_right_payment {
+ padding: 10px;
+ width: 210px;
+ height: 408px;
+ background:  #efefef url('../images/splashbox_bg.png') repeat-x;  
+ font-size: 11px;
+ margin: 0px;
+}
+
+.paypal {
+ text-align: center;
+ margin: 20px 0px 20px 0px;   
+}
+
+.payment_footer {
+ width: 780px;
+ height: 84px;
+ margin: 0px;
+ background: #f1f1f1;
+ border-top: 1px solid #b9b8b8;
+}
+
+.payment_footer_list {
+ width: 736px;
+ height: 82px;
+ margin: 0px;
+ padding: 10px 0px 0px 34px;
+ border-top: 1px solid #fff;
+}
+
+.payment_footer_ul {
+ float: left;
+ margin: 5px 10px 0px 0px;   
+ padding: 0px;
+}
+
+.payment_footer_ul li {
+ list-style-type: none;   
+ background: #ccc;
+ width: 165px;
+ font-size: 10px;
+ padding-left: 17px;
+ background: url('../images/bullet.png') no-repeat 0px 4px; 
+ margin: 0px 0px 5px 0px;  
+}
+
+#cvv2explanation {   
+ display: none;
+}
+
+.contact_box {
+ width: 398px;
+ height: 42px;   
+ margin-top: 20px;
+ padding: 25px 0px 0px 95px;
+}
+
+.error {
+    
+ height: 88px;
+ padding-top: 15px;
+ position: relative;
+ background: url('../images/errorbg.png') no-repeat; 
+ margin-top: 13px;    
+ margin-bottom: 13px; 
+ color: #ca0000;
+ font-weight: bold;
+ text-align: center;
+ 
+}
+
+.error img {
+ margin-right: 12px;   
+}
+

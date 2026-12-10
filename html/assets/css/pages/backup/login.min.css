@@ -1,0 +1,77 @@
+/*\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\
+  LOGIN PAGE CSS FOR CANOPY
+//////////////////////////////////*/
+body{width:100%;height:100%;max-height:100vh}
+body{--login_footer_height:110px;--login_wrapper_height:calc(100vh - var(--login_footer_height));--login_footer_img_height:calc(var(--login_footer_height) * .3)}
+body:not(.login-body){color:#fff}
+#login{height:100vh}
+#login{width:100%;background-image:url(../../../images/backgrounds/login-backdrop.jpg);background-repeat:no-repeat;background-position:center top;background-size:cover}
+#login .login-wrapper,
+#login .login-wrapper>.row{height:var(--login_wrapper_height)}
+#login .login-body{width:100%;max-width:360px;background-color:rgba(255,255,255,0.5);padding:1.5rem;margin:0 auto;-webkit-box-shadow:0 .6rem 1.6rem rgba(0,0,0,.25);box-shadow:0 .6rem 1.6rem rgba(0,0,0,.25)}
+#login .login-body *{color:var(--gray_color_s5)}
+#login .login-wrap{background-color:rgba(255,255,255,0.3);padding:2rem}
+#login .login-wrap .login-brand{display:block;text-align:center;margin:0 auto 1.5rem}
+#login .login-wrap .login-brand img{width:180px;height:auto;border-radius:2.5rem;padding:1rem 1.2rem;margin:0 auto;-webkit-transition:all .3s;-o-transition:all .3s;transition:all .3s}
+#login .login-wrap .login-brand:hover img{-webkit-box-shadow:0 0.25rem 0.8rem rgba(0,0,0,0.2);box-shadow:0 0.25rem 0.8rem rgba(0,0,0,0.2)}
+#login .login-wrap .login-heading{font-size:3rem;font-weight:700;text-align:center;margin:0 auto 2rem}
+#login .login-wrap .login-heading span.admin{font-family:var(--font_family_body);font-size:1.4rem;font-weight:400}
+
+#login .login-wrap .login-form .form-group{margin-bottom:0}
+#login input:-internal-autofill-selected,
+#login .login-wrap .login-form input{position:relative;height:35px;font-size:1.6rem;line-height:1;color:var(--gray_color_s5)!important;background-color:#fff!important;border-radius:.3rem}
+#login .login-wrap,
+#login .login-wrap .login-form input{border:1px solid var(--gray_color)}
+#login .login-wrap .login-form button{position:relative;font-size:1.4rem;font-weight:500;letter-spacing:.05rem;color:#fff;border-radius:.3rem;margin:3rem auto;-webkit-box-shadow:none;box-shadow:none}
+#login .login-wrap .login-form button.hover_arrow::after{position:absolute;height:max-content;font-weight:400;top:1.1rem;margin-left:3rem;content:"\f090"}
+#login .login-wrap .login-form button.hover_arrow:hover::after{margin-left:7rem}
+#login .login-wrap .login-form .forgot{font-family:var(--font_family_body);font-size:1.5rem;font-weight:400;font-style:italic;text-align:center}
+#login .login-wrap .login-form .forgot a{color:var(--primary)}
+#login .login-wrap .login-form .forgot a:hover{color:var(--success)}
+#login .login-wrap .primary{color:var(--primary)}
+#login .login-wrap .danger{color:var(--danger)}
+#login .login-wrap .success{color:var(--success)}
+
+#login #footer-bottom,
+#login #footer-bottom .row{height:var(--login_footer_height)}
+#login #footer-bottom{position:absolute;width:100%;background-color:rgba(17,20,22,0.85);border-top:none;bottom:0;left:0;right:0;padding:0;margin:0 auto}
+#login #footer-bottom [class*="col-"]{height:-webkit-max-content;height:-moz-max-content;height:max-content}
+#login #footer-bottom .col-lg-3{margin-top:1rem}
+#login #footer-bottom .col-lg-9{margin-top:-0.5rem}
+#login #footer-bottom .widget img:not(.powered){width:auto;height:var(--login_footer_img_height)}
+#login #footer-bottom,
+#login #footer-bottom a,
+#login #footer-bottom .widget-pages ul li .powered a:hover,
+#login #footer-bottom .widget-pages p{color:var(--gray_color_t1)}
+#login #footer-bottom .widget-pages ul li{border-right-color:var(--gray_color_t1);border-right:none;padding-right:0;margin-right:0}
+
+#login #login_form input{font-size:1.5rem;padding:.6rem 0.8rem .6rem 3.6rem}
+#login #login_form .form-group i{position:absolute;width:30px;height:35px;font-size:1.4rem;color:#fff;background-color:var(--pri_color);border-radius:.3rem 0 0 .3rem;bottom:0;left:0}
+#login #login_form .form-group i::before{position:relative;top:1.1rem;left:0.9rem}
+
+@media (min-width:576px) {
+	#login #footer-bottom .widget-pages ul li:not(:last-child){border-right:1px solid;padding-right:.8rem;margin-right:.8rem}
+}
+@media (min-width:576px) and (max-width:767.98px) {
+	body{--login_footer_height:90px;--login_footer_img_height:calc(var(--login_footer_height) * .38)}
+	#login #footer-bottom .widget-pages ul li span.copyright{font-size:1.3rem;margin-bottom:0}
+}
+@media (min-width:768px) {
+	#login .login-wrapper:not(#recover_pass) .login-body{max-width:390px}
+	#login #login_form input{font-size:1.6rem}
+}
+@media (min-width:768px) and (max-width:991.98px) {
+	body{--login_footer_height:90px;--login_footer_img_height:calc(var(--login_footer_height) * .38)}
+}
+@media (min-width:992px) {
+	body{--login_footer_height:60px;--login_footer_img_height:calc(var(--login_footer_height) * .54)}
+	#login #footer-bottom .col-lg-3{margin-top:0}
+	#login #footer-bottom .col-lg-9{margin-top:0}
+}
+
+#recover_pass .login-wrap .login-heading{font-size:2.2rem;font-weight:700;text-align:center;margin:0 auto 2rem}
+#recover_pass .login-wrap p.reset{font-family:var(--font_family_body);font-size:1.4rem;font-weight:400;text-align:center;margin:0 auto 1rem}
+#recover_pass .login-wrap .border{background-color:var(--gray_color_t5);padding:1rem}
+#recover_pass .login-wrap .border p.reset{font-size:1.5rem}
+#recover_pass .login-wrap .border p.reset:first-child{font-size:1.8rem;line-height:1.33;margin-bottom:1.5rem}
+#recover_pass .login-wrap .login-form button{margin:2rem auto}

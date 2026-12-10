@@ -1,0 +1,402 @@
+Options +FollowSymLinks
+
+DirectoryIndex index.php
+
+AddDefaultCharset UTF-8
+
+<IfModule mod_expires.c>
+	<FilesMatch "\.(jpg|jpeg|png|gif|svg|ico|mp4|woff|js|css)$">
+		ExpiresActive On
+		ExpiresDefault "access plus 1 month"
+	</FilesMatch>
+</IfModule>
+
+RewriteEngine On
+
+RewriteRule 2020/09/24/hello-world/ https://www.soulegria.com/ [R=301,L]
+RewriteRule Array https://www.soulegria.com/ [R=301,L]
+RewriteRule category/uncategorized/ https://www.soulegria.com/ [R=301,L]
+RewriteRule bend-not-break https://www.soulegria.com/ [R=301,L]
+RewriteRule blogs https://www.soulegria.com/ [R=301,L]
+RewriteRule blogs/916 https://www.soulegria.com/ [R=301,L]
+RewriteRule category/intimacy https://www.soulegria.com/ [R=301,L]
+RewriteRule category/mental https://www.soulegria.com/ [R=301,L]
+RewriteRule category/uncategorized https://www.soulegria.com/ [R=301,L]
+RewriteRule family-travelling https://www.soulegria.com/ [R=301,L]
+RewriteRule found https://www.soulegria.com/ [R=301,L]
+RewriteRule ranch/about-us https://www.soulegria.com/ [R=301,L]
+RewriteRule ranch/approach https://www.soulegria.com/ [R=301,L]
+RewriteRule ranch/contact https://www.soulegria.com/ [R=301,L]
+RewriteRule ranch/life-skills https://www.soulegria.com/ [R=301,L]
+RewriteRule ranch/our-approach-2 https://www.soulegria.com/ [R=301,L]
+RewriteRule ranch/our-campus https://www.soulegria.com/ [R=301,L]
+RewriteRule ranch/our-model https://www.soulegria.com/ [R=301,L]
+RewriteRule ranch/schedule https://www.soulegria.com/ [R=301,L]
+RewriteRule ranch/testimonials https://www.soulegria.com/ [R=301,L]
+RewriteRule rules-for-adult-children https://www.soulegria.com/ [R=301,L]
+RewriteRule soulegria-defined https://www.soulegria.com/ [R=301,L]
+RewriteRule tag/rules https://www.soulegria.com/ [R=301,L]
+RewriteRule troubled-youth https://www.soulegria.com/ [R=301,L]
+RewriteRule wp-signup.php?new=leadership-ranch https://www.soulegria.com/ [R=301,L]
+
+RewriteCond %{HTTP_HOST} ^soulegria\.com
+RewriteCond %{SERVER_PORT} 80
+RewriteRule ^(.*)$ https://www.soulegria.com/$1 [L,R=301]
+RewriteCond %{HTTP_HOST} !^www\.soulegria\.com
+RewriteRule ^(.*)$ https://www.soulegria.com/$1 [R=301,L]
+
+RewriteRule ^$ zyndio.php?var=Front/$1 [L,NS]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^protected/(.*)$ protected/index.php?var=$1 [L,NS]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ajax/(.*)$ ajax/index.php?var=$1 [L,NS]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^api/(.*)$ api/index.php?var=$1 [L,NS]
+
+# CUSTOM PAGES
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^Front/(.*)$ zyndio.php?var=Front/$1 [L,NS]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^about/(.*)$ zyndio.php?var=About/$1 [L,NS]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^About/(.*)$ zyndio.php?var=About/$1 [L,NS]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^brief/(.*)$ zyndio.php?var=Brief/$1 [L,NS]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^Brief/(.*)$ zyndio.php?var=Brief/$1 [L,NS]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^changepass/(.*)$ zyndio.php?var=ChangePass/$1 [L,NS]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ChangePass/(.*)$ zyndio.php?var=ChangePass/$1 [L,NS]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^checkout/(.*)$ zyndio.php?var=Checkout/$1 [L,NS]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^Checkout/(.*)$ zyndio.php?var=Checkout/$1 [L,NS]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^contact/(.*)$ zyndio.php?var=Contact/$1 [L,NS]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^Contact/(.*)$ zyndio.php?var=Contact/$1 [L,NS]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^demo/(.*)$ zyndio.php?var=Demo/$1 [L,NS]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^Demo/(.*)$ zyndio.php?var=Demo/$1 [L,NS]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^login/(.*)$ zyndio.php?var=Login/$1 [L,NS]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^Login/(.*)$ zyndio.php?var=Login/$1 [L,NS]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^loginexpire/(.*)$ zyndio.php?var=Login/$1 [L,NS]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^LoginExpire/(.*)$ zyndio.php?var=Login/$1 [L,NS]
+
+#RewriteCond %{REQUEST_FILENAME} !-f
+#RewriteCond %{REQUEST_FILENAME} !-d
+#RewriteRule ^loginexpire/(.*)$ zyndio.php?var=LoginExpire/$1 [L,NS]
+#RewriteCond %{REQUEST_FILENAME} !-f
+#RewriteCond %{REQUEST_FILENAME} !-d
+#RewriteRule ^LoginExpire/(.*)$ zyndio.php?var=LoginExpire/$1 [L,NS]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^mycompany/(.*)$ zyndio.php?var=MyCompany/$1 [L,NS]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^MyCompany/(.*)$ zyndio.php?var=MyCompany/$1 [L,NS]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^PreApp/(.*)$ zyndio.php?var=PreApp/$1 [L,NS]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^preapp/(.*)$ zyndio.php?var=PreApp/$1 [L,NS]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^precheckout/(.*)$ zyndio.php?var=PreCheckout/$1 [L,NS]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^PreCheckout/(.*)$ zyndio.php?var=PreCheckout/$1 [L,NS]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^privacy/(.*)$ zyndio.php?var=Privacy/$1 [L,NS]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^Privacy/(.*)$ zyndio.php?var=Privacy/$1 [L,NS]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^recoverpass/(.*)$ zyndio.php?var=RecoverPass/$1 [L,NS]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^RecoverPass/(.*)$ zyndio.php?var=RecoverPass/$1 [L,NS]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^search/(.*)$ zyndio.php?var=Search/$1 [L,NS]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^Search/(.*)$ zyndio.php?var=Search/$1 [L,NS]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^searchframe(.*)$ zyndio.php?var=SearchFrame/$1 [L,NS]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^SearchFrame/(.*)$ zyndio.php?var=SearchFrame/$1 [L,NS]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^signup/(.*)$ zyndio.php?var=Signup/$1 [L,NS]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^Signup/(.*)$ zyndio.php?var=Signup/$1 [L,NS]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^staff/(.*)$ zyndio.php?var=Staff/$1 [L,NS]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^Staff/(.*)$ zyndio.php?var=Staff/$1 [L,NS]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^thanks/(.*)$ zyndio.php?var=Thanks/$1 [L,NS]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^Thanks/(.*)$ zyndio.php?var=Thanks/$1 [L,NS]
+
+# SYSTEM/TEMPLATE PAGES
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^author/(.*)$ zyndio.php?var=Author/$1 [L,NS]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^Author/(.*)$ zyndio.php?var=Author/$1 [L,NS]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^feed/(.*)$ zyndio.php?var=Feed/$1 [L,NS]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^Feed/(.*)$ zyndio.php?var=Feed/$1 [L,NS]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^feeditem/(.*)$ zyndio.php?var=FeedItem/$1 [L,NS]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^FeedItem/(.*)$ zyndio.php?var=FeedItem/$1 [L,NS]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^glossary/(.*)$ zyndio.php?var=Glossary/$1 [L,NS]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^Glossary/(.*)$ zyndio.php?var=Glossary/$1 [L,NS]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^searchcompanylist/(.*)$ zyndio.php?var=SearchCompanyList/$1 [L,NS]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^SearchCompanyList/(.*)$ zyndio.php?var=SearchCompanyList/$1 [L,NS]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^searchresult/(.*)$ zyndio.php?var=SearchResult/$1 [L,NS]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^SearchResult/(.*)$ zyndio.php?var=SearchResult/$1 [L,NS]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^searchtopicgroup/(.*)$ zyndio.php?var=SearchTopicGroup/$1 [L,NS]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^SearchTopicGroup/(.*)$ zyndio.php?var=SearchTopicGroup/$1 [L,NS]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^tag/(.*)$ zyndio.php?var=Tag/$1 [L,NS]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^Tag/(.*)$ zyndio.php?var=Tag/$1 [L,NS]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^topiclist/(.*)$ zyndio.php?var=TopicList/$1 [L,NS]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^TopicList/(.*)$ zyndio.php?var=TopicList/$1 [L,NS]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^landingpage/(.*)$ zyndio.php?var=LandingPage/LandingPage/$1 [L,NS]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^LandingPage/(.*)$ zyndio.php?var=LandingPage/LandingPage/$1 [L,NS]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^article/(.*)$ zyndio.php?var=LandingPage/Article/$1 [L,NS]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^Article/(.*)$ zyndio.php?var=LandingPage/Article/$1 [L,NS]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^articles/(.*)$ zyndio.php?var=LandingPage/Articles/$1 [L,NS]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^Articles/(.*)$ zyndio.php?var=LandingPage/Articles/$1 [L,NS]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^groups/(.*)$ zyndio.php?var=LandingPage/Groups/$1 [L,NS]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^Groups/(.*)$ zyndio.php?var=LandingPage/Groups/$1 [L,NS]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^info/(.*)$ zyndio.php?var=LandingPage/Info/$1 [L,NS]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^Info/(.*)$ zyndio.php?var=LandingPage/Info/$1 [L,NS]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^locations/(.*)$ zyndio.php?var=LandingPage/Locations/$1 [L,NS]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^Locations/(.*)$ zyndio.php?var=LandingPage/Locations/$1 [L,NS]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^reviews/(.*)$ zyndio.php?var=LandingPage/Reviews/$1 [L,NS]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^Reviews/(.*)$ zyndio.php?var=LandingPage/Reviews/$1 [L,NS]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^social/(.*)$ zyndio.php?var=LandingPage/Social/$1 [L,NS]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^Social/(.*)$ zyndio.php?var=LandingPage/Social/$1 [L,NS]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^testimonials/(.*)$ zyndio.php?var=LandingPage/Testimonials/$1 [L,NS]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^Testimonials/(.*)$ zyndio.php?var=LandingPage/Testimonials/$1 [L,NS]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^approach/(.*)$ zyndio.php?var=Approach/$1 [L,NS]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^Approach/(.*)$ zyndio.php?var=Approach/$1 [L,NS]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^story/(.*)$ zyndio.php?var=Story/$1 [L,NS]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^Story/(.*)$ zyndio.php?var=Story/$1 [L,NS]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^program/(.*)$ zyndio.php?var=Program/$1 [L,NS]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^Program/(.*)$ zyndio.php?var=Program/$1 [L,NS]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^pre-admit/(.*)$ zyndio.php?var=Preadmit/$1 [L,NS]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^Pre-admit/(.*)$ zyndio.php?var=Preadmit/$1 [L,NS]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^facility/(.*)$ zyndio.php?var=Facility/$1 [L,NS]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^Facility/(.*)$ zyndio.php?var=Facility/$1 [L,NS]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^lifeskills/(.*)$ zyndio.php?var=LifeSkills/$1 [L,NS]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^LifeSkills/(.*)$ zyndio.php?var=LifeSkills/$1 [L,NS]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^admissions/(.*)$ zyndio.php?var=Admissions/$1 [L,NS]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^Admissions/(.*)$ zyndio.php?var=Admissions/$1 [L,NS]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^g/(.*)$ zyndio.php?var=Cat/$1 [L,NS]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^f/(.*)$ zyndio.php?var=$1 [L,NS]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ zyndio.php?var=$1 [L,NS]
+
+RewriteBase /
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule . /index.php [L]
+#Fix Rewrite
+Options -Multiviews

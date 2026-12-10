@@ -1,0 +1,135 @@
+@charset "utf-8";
+
+body.bd .main {width: 990px;}
+body.bd #ja-wrapper {min-width: 990px;}
+.searchbtnr:hover {background-position:-90px -0px;}
+.searchbtnr:active {background-position:-180px -0px;}
+
+.image-window {position: relative;overflow: hidden;}.top-trending-discussion-container{z-index:0}.top-trending-discussion-container .top-trending-discussion{position:relative;height:90px;margin-bottom:0;background-color:#f7f1ee;box-shadow:0 2px 4px #ccc}.top-trending-discussion-container .top-trending-discussion h3{float:left;background:#000;color:#fff;font-family:ff-din-web-condensed,helvetica,sans-serif;font-size:30px;line-height:27px;text-transform:uppercase;padding:20px 10px 10px 20px;width:150px;height:60px;font-weight:normal;margin:0 10px 0 0;position:relative}.top-trending-discussion-container .top-trending-discussion h3:after{display:block;content:'';height:90px;width:24px;position:absolute;right:-22px;top:0;background:transparent url(http://www.therapyinsider.com/img/arrows-right.v745c3f62.png) no-repeat -189px -5px}@media only screen and (-webkit-min-device-pixel-ratio:1.3),only screen and (min-resolution:124.8dpi){.top-trending-discussion-container .top-trending-discussion h3:after{background-image:url(http://www.therapyinsider.com/img/arrows-right@2x.vc6290312.png);-webkit-background-size:515px 100px;-moz-background-size:515px 100px;background-size:515px 100px}}.top-trending-discussion-container .top-trending-discussion h3 em{font-style:italic;color:#fa4b2a;display:block}.top-trending-discussion-container .top-trending-discussion .story{padding:19px 20px 10px 20px;float:left;width:770px;position:relative}.top-trending-discussion-container .top-trending-discussion .story h2{font-family:adelle,georgia;text-transform:none;margin:0}.top-trending-discussion-container .top-trending-discussion .story h2 a,.top-trending-discussion-container .top-trending-discussion .story h2 a:visited{color:#000}.top-trending-discussion-container.big-story-banner .top-trending-discussion,.top-trending-discussion-container.ces-banner .top-trending-discussion,.top-trending-discussion-container.washpo-banner .top-trending-discussion{height:57px}.top-trending-discussion-container.big-story-banner .top-trending-discussion h3,.top-trending-discussion-container.ces-banner .top-trending-discussion h3,.top-trending-discussion-container.washpo-banner .top-trending-discussion h3{height:17px;width:150px;font-size:30px;line-height:23px;padding:20px;padding-right:10px;margin:0}.top-trending-discussion-container.big-story-banner .top-trending-discussion h3:after,.top-trending-discussion-container.ces-banner .top-trending-discussion h3:after,.top-trending-discussion-container.washpo-banner .top-trending-discussion h3:after{height:57px;width:21px;right:-19px;background-position:-195px -20px}.top-trending-discussion-container.big-story-banner .top-trending-discussion h3 em,.top-trending-discussion-container.ces-banner .top-trending-discussion h3 em,.top-trending-discussion-container.washpo-banner .top-trending-discussion h3 em{color:#139bf2 !important;display:inline;font-style:normal}.top-trending-discussion-container.big-story-banner .top-trending-discussion .story,.top-trending-discussion-container.ces-banner .top-trending-discussion .story,.top-trending-discussion-container.washpo-banner .top-trending-discussion .story{display:inline-block;width:770px;padding-right:20px;padding-left:30px}.top-trending-discussion-container.big-story-banner .top-trending-discussion .story a:hover,.top-trending-discussion-container.ces-banner .top-trending-discussion .story a:hover,.top-trending-discussion-container.washpo-banner .top-trending-discussion .story a:hover{color:#179af2 !important}.top-trending-discussion-container.big-story-banner .top-trending-discussion .story h2,.top-trending-discussion-container.ces-banner .top-trending-discussion .story h2,.top-trending-discussion-container.washpo-banner .top-trending-discussion .story h2{margin-right:0}.news-chunk-1 .column.grid_4 .padbot20 article{padding-bottom:20px;border-bottom:solid 1px #ddd}.news-chunk-1{padding-bottom:60px}.news-chunk-1 .column{width:333px}.news-chunk-1 .column:first-child{border-left:0}.news-chunk-1 .column article{width:300px;margin:0 auto;padding:0 20px 10px}.news-chunk-1 .column article:first-child{margin-top:0}.news-chunk-3 article,.news-chunk-4 article{margin:0 0 15px}.news-chunk-3 article .byline,.news-chunk-4 article .byline{margin:10px 0;font-size:11px;color:#000}.news-chunk-3 article .title,.news-chunk-4 article .title{font-size:22px;line-height:24px}.news-chunk-3 hr,.news-chunk-4 hr{margin:0}.news-chunk-3.bottom-padding,.news-chunk-4.bottom-padding{padding-bottom:60px}.news-chunk-3 .column article,.news-chunk-4 .column article{margin:0 auto;padding:0 20px 10px}.news-chunk-4{padding-bottom:60px}.hentry:hover .admin-menu,.article-body:hover .admin-menu,.node:hover .admin-menu,.stream-head:hover .admin-menu,.touchUnavailable article:hover .admin-menu,.touch .admin-menu,header:hover .admin-menu{display:block}article,aside,details,figcaption,figure,footer,header,hgroup,nav,section{display:block}audio,canvas,video{display:inline-block;*display:inline;*zoom:1}header,nav,section,article,aside,footer,hgroup{display:block}p a:hover,li a:hover,quote a:hover,blockquote a:hover,h1 a:hover,h2 a:hover,h3 a:hover,h4 a:hover,h5 a:hover,h6 a:hover,td a:hover{text-decoration:underline}.pagination a:hover,a:hover h2,a:hover h3,a:hover h4,.byline a:hover,.title a:hover,#hero .hero-overlay .section li a:hover{text-decoration:underline;color:#179AF3}blockquote,blockquote p,article.permalink blockquote p{color:#333;font-size:13px;line-height:17px}blockquote{margin:1em 25px}blockquote p{margin-top:0}.column-border-right,.border-r,article.permalink.product-review-entry .border-r,article.permalink.feature-entry .border-r{margin-right:-1px;border-right:solid 1px #ddd}.column-border-top,.border-t{margin-top:-1px;border-top:solid 1px #ddd}.column-border-bottom,.border-b{margin-bottom:-1px;border-bottom:solid 1px #ddd}.grid_4.content-container.social-buttons,.grid_4.content-container.rightcol,.grid_4.c-contain.social-buttons,.grid_4.c-contain.rightcol{padding-right:16px}.grid_4.c-contain.border-l2{border-left:1px solid #ddd;width:299px}.hash-bl article:before{content:"";position:absolute;width:5px;height:5px;background:url(http://www.therapyinsider.com/img/hash-marks.v1ff99762.png) top right no-repeat;z-index:0;bottom:-1px;left:-1px}.hash-br article:after{content:"";position:absolute;width:5px;height:5px;background:url(http://www.therapyinsider.com/img/hash-marks.v1ff99762.png) top left no-repeat;z-index:0;bottom:-1px;right:-1px}.hash-all:before{content:"";position:absolute;width:5px;height:5px;background:url(http://www.therapyinsider.com/img/hash-marks.v1ff99762.png) bottom right no-repeat;z-index:0;top:-1px;left:-1px}.hash-all:after{content:"";position:absolute;width:5px;height:5px;background:url(http://www.therapyinsider.com/img/hash-marks.v1ff99762.png) bottom left no-repeat;z-index:0;top:-1px;right:-1px}.hash-all article:before{content:"";position:absolute;width:5px;height:5px;background:url(http://www.therapyinsider.com/img/hash-marks.v1ff99762.png) top right no-repeat;z-index:0;bottom:-1px;left:-1px}.hash-all article:after{content:"";position:absolute;width:5px;height:5px;background:url(http://www.therapyinsider.com/img/hash-marks.v1ff99762.png) top left no-repeat;z-index:0;bottom:-1px;right:-1px}.hash-top:before{content:"";position:absolute;width:5px;height:5px;background:url(http://www.therapyinsider.com/img/hash-marks.v1ff99762.png) bottom right no-repeat;z-index:0;top:-1px;left:-1px}.hash-top:after{content:"";position:absolute;width:5px;height:5px;background:url(http://www.therapyinsider.com/img/hash-marks.v1ff99762.png) bottom left no-repeat;z-index:0;top:-1px;right:-1px}.hash-bottom article:before{content:"";position:absolute;width:5px;height:5px;background:url(http://www.therapyinsider.com/img/hash-marks.v1ff99762.png) top right no-repeat;z-index:0;bottom:-1px;left:-1px}.hash-bottom article:after{content:"";position:absolute;width:5px;height:5px;background:url(http://www.therapyinsider.com/img/hash-marks.v1ff99762.png) top left no-repeat;z-index:0;bottom:-1px;right:-1px}.hash-right:after{content:"";position:absolute;width:5px;height:5px;background:url(http://www.therapyinsider.com/img/hash-marks.v1ff99762.png) bottom left no-repeat;z-index:0;top:-1px;right:-1px}.hash-right article:after{content:"";position:absolute;width:5px;height:5px;background:url(http://www.therapyinsider.com/img/hash-marks.v1ff99762.png) top left no-repeat;z-index:0;bottom:-1px;right:-1px}.hash-left:before{content:"";position:absolute;width:5px;height:5px;background:url(http://www.therapyinsider.com/img/hash-marks.v1ff99762.png) bottom right no-repeat;z-index:0;top:-1px;left:-1px}.hash-left article:before{content:"";position:absolute;width:5px;height:5px;background:url(http://www.therapyinsider.com/img/hash-marks.v1ff99762.png) top right no-repeat;z-index:0;bottom:-1px;left:-1px}.topline:before{top:0}.topline:after{top:0}.bottomline article:before{bottom:0}.bottomline article:after{bottom:0}.rightline:after{right:0}.rightline article:after{right:0}.tr-double-wide:after{width:9px;right:-4px}.tl-double-tall:before{height:9px;top:-5px}.top-double-tall:before{height:9px;top:-5px}.top-double-tall:after{height:9px;top:-5px}.hub-chunk.hide-hash-overflow .top-double-tall:before{height:5px;top:-1px}.hub-chunk.hide-hash-overflow .top-double-tall:after{height:5px;top:-1px}.news-chunk-1 .column.grid_4 .padbot20 article{padding-bottom:20px;border-bottom:solid 1px #ddd}.shim-up .categories{margin-top:-1px}.topborder{border-top:solid 1px #ddd}.form-section{margin:25px 0}.form-section input[type="number"]{width:50px}.post-list{margin:0;padding:0}.post-list li{margin:20px 0}.header-reskin .m-new-articles__toggle{height:59px;border-top:1px solid #ddd}article,.hero-feature{position:relative}article .edit-link,.hero-feature .edit-link{position:absolute;top:5px;right:5px;width:16px;height:16px;line-height:16px;display:none;z-index:25;background:#fff;-moz-border-radius:4px;-webkit-border-radius:4px;border-radius:4px;padding:2px}article:hover .edit-link,.hero-feature:hover .edit-link{display:block}article:hover .edit-link:hover,.hero-feature:hover .edit-link:hover{background:#ff9}.wide .article-content{float:left;width:300px}.wide .article-image{float:right;width:300px}.storybox{position:relative}.faux-columns-3{background:transparent url(http://www.therapyinsider.com/img/faux-column-bg.v2fdbd002.gif) repeat-y -1040px 0}.news-chunk-1{padding-bottom:60px}.news-chunk-1 .column{width:333px}.news-chunk-1 .column:first-child{border-left:0}.news-chunk-1 .column article{width:293px;margin:0 auto;padding:0 20px 10px}.news-chunk-1 .column article:first-child{margin-top:0}.news-chunk-3 article,.news-chunk-4 article{margin:0 0 15px}.news-chunk-3 article .byline,.news-chunk-4 article .byline{margin:10px 0;font-size:11px;color:#000}.news-chunk-3 article .title,.news-chunk-4 article .title{font-size:22px;line-height:24px}.news-chunk-3 hr,.news-chunk-4 hr{margin:0}.news-chunk-3.bottom-padding,.news-chunk-4.bottom-padding{padding-bottom:60px}.news-chunk-3 .column article,.news-chunk-4 .column article{margin:0 auto;padding:0 20px 10px}.news-chunk-4{padding-bottom:60px}.pagination.hub-pagination{background:#f7f7f7;border-top:solid 1px #ddd}.feature-box.review-wide .update-count{position:absolute;bottom:25px;left:30px;z-index:1000}.feature-box.review-wide .update-count span{padding-left:25px}#bottom-heroes,#middle-heroes{position:relative;height:350px}article{margin:15px 0}article header{position:relative;z-index:0}article.no-photo .article-image{display:none}article p{margin:10px 0;font-size:13px;line-height:18px}article ul,article ol{padding:0 0 0 20px}article li{font-size:13px;line-height:17px;margin-bottom:6px;margin-left:5px;color:#333}article.permalink table{border-collapse:collapse;width:100%;margin:30px 0}article.permalink table th{font-family:ff-din-web-condensed,helvetica,sans-serif;text-transform:uppercase;color:#fa4b2a;font-size:20px;line-height:24px;background:url(http://www.therapyinsider.com/img/dot-border.v1a3ae352.png) repeat-x bottom;padding:2px 5px;font-style:italic;text-align:center}article.permalink table td{font-size:14px;padding:15px 5px 0;font-weight:normal;text-align:center}article.permalink table td:first-child{font-weight:bold;text-align:left}article p a{color:#179af2}article .title{font-size:24px;font-weight:400;letter-spacing:-1px;line-height:26px;margin:10px 0}article .title a{text-decoration:none;color:#000}article .title a:hover{text-decoration:underline;color:#179af2}article .inline-read-more{color:#FFF}article .byline{margin:0 0 8px;font-size:11px}article .byline span.email{margin-left:5px;background-image:url(http://www.therapyinsider.com/img/ui-icons.v7c890112.png);background-repeat:no-repeat;background-position:-2px -118px}@media only screen and (-webkit-min-device-pixel-ratio:1.3),only screen and (min-resolution:124.8dpi){article .byline span.email{background-image:url(http://www.therapyinsider.com/img/ui-icons@2x.v5cb7ecd2.png);-webkit-background-size:17px 190px;-moz-background-size:17px 190px;background-size:17px 190px}}article .byline span.twitter{background-image:url(http://www.therapyinsider.com/img/ui-icons.v7c890112.png);background-repeat:no-repeat;background-position:-2px 2px}@media only screen and (-webkit-min-device-pixel-ratio:1.3),only screen and (min-resolution:124.8dpi){article .byline span.twitter{background-image:url(http://www.therapyinsider.com/img/ui-icons@2x.v5cb7ecd2.png);-webkit-background-size:17px 190px;-moz-background-size:17px 190px;background-size:17px 190px}}article .byline span.twitter,article .byline span.email{margin-right:5px;padding-left:15px}article .byline span.twitter a,article .byline span.email a{font-size:11px;font-style:italic;color:#333}article .byline span.twitter a:hover,article .byline span.twitter a:active,article .byline span.email a:hover,article .byline span.email a:active{color:#179af2}article .author{text-decoration:none;color:#000;font-weight:800;margin-right:3px;border-right:1px solid #666;padding-right:6px}article .comment-count{font-size:11px;padding:3px 3px 2px;margin-top:-3px}article .comment-count:after{position:absolute;bottom:-8px;right:0;left:auto;content:"";width:7px;height:8px;background-color:transparent;background-repeat:no-repeat;background-position:-8px -87px;background-image:url(http://www.therapyinsider.com/img/ribbongles.v51a515f2.png)}@media only screen and (-webkit-min-device-pixel-ratio:1.3),only screen and (min-resolution:124.8dpi){article .comment-count:after{background-image:url(http://www.therapyinsider.com/img/ribbongles@2x.vd7b372c2.png);-webkit-background-size:40px 97px;-moz-background-size:40px 97px;background-size:40px 97px}}article .update-count{display:inline-block;margin:10px 0 10px -20px;font-size:14px;font-family:ff-din-web-condensed,helvetica,sans-serif;font-weight:400;text-transform:uppercase;z-index:1;line-height:1.7}article .update-count span{background:transparent url(http://www.therapyinsider.com/img/update-arrow.v88042da2.png) no-repeat bottom right;display:inline-block;height:21px;color:#FFF;padding:0 12px 0 20px;margin-right:-18px;z-index:1;position:relative}@media only screen and (-webkit-min-device-pixel-ratio:1.3),only screen and (min-resolution:124.8dpi){article .update-count span{background-image:url(http://www.therapyinsider.com/img/update-arrow@2x.vc0c31b52.png);-webkit-background-size:389px 43px;-moz-background-size:389px 43px;background-size:389px 43px}}article .update-count a{background:transparent url(http://www.therapyinsider.com/img/update-arrow.v88042da2.png) no-repeat top right;display:inline-block;text-decoration:none;height:21px;color:#FFF;z-index:0;position:relative;padding:0 12px 0 20px;font-style:italic}@media only screen and (-webkit-min-device-pixel-ratio:1.3),only screen and (min-resolution:124.8dpi){article .update-count a{background-image:url(http://www.therapyinsider.com/img/update-arrow@2x.vc0c31b52.png);-webkit-background-size:389px 43px;-moz-background-size:389px 43px;background-size:389px 43px}}article .update-list{font-size:12px;margin:0;padding:0}article .update-list li{list-style-type:none;margin:0 0 15px;font-size:11px}article .update-list li a{display:block;text-decoration:none;color:#179af2;font-family:adelle,georgia;font-size:12px}article iframe{border:0}article:hover .inline-read-more{color:#179af2}quote,q{margin:20px 0;display:block;color:#777;display:block;text-transform:uppercase;font-style:italic;letter-spacing:-1px;font-family:ff-din-web-condensed,helvetica,sans-serif;font-size:28px;line-height:28px}quote a,q a{color:#179af2}quote.big,q.big{font-size:24px;line-height:24px}quote.huge,q.huge{font-size:45px;line-height:45px}quote em,q em{font-size:12px;font-style:normal;display:block;font-weight:800;margin-top:5px;color:#666;line-height:13px;letter-spacing:0;font-family:helvetica,arial,sans-serif;text-align:right;padding-right:10px;text-transform:none}quote em:before,q em:before{content:"- "}.image-window{position:relative;overflow:hidden}article.permalink.article-entry .image-window,article.permalink.stream-entry .image-window,.shadowbox{position:relative}article.permalink.article-entry .image-window:before,article.permalink.stream-entry .image-window:before,.shadowbox:before{-moz-box-shadow:inset 0 0 50px rgba(0,0,0,0.1);-webkit-box-shadow:inset 0 0 50px rgba(0,0,0,0.1);box-shadow:inset 0 0 50px rgba(0,0,0,0.1);z-index:10;position:absolute;top:0;left:0;width:100%;height:100%;content:""}article.permalink header h2.subheadline,article.permalink header h2.subheadline p{font-size:28px;line-height:30px;color:#bbb;font-family:adelle,georgia;font-style:italic;text-transform:none;margin:8px 0 10px}article.permalink header h2.subheadline p,article.permalink header h2.subheadline p p{margin:0}article.permalink .story-image{margin-bottom:20px}article.permalink .story-image img{display:block;margin:0 auto}.categories {margin: 0 0 10px !important;height: 17px;}.widget.trending-dicussions{border:solid 6px #f1eeec;padding-top:20px}.widget.trending-dicussions .widget-title{background-image:url(http://www.therapyinsider.com/img/logos-s62180151a8.v70f2c3b2.png);background-position:0 -183px;background-repeat:no-repeat;text-indent:-9000px;width:276px;height:90px;margin:0 auto 20px}@media only screen and (-webkit-min-device-pixel-ratio:1.3),only screen and (min-resolution:124.8dpi){.widget.trending-dicussions .widget-title{background-image:url(http://www.therapyinsider.com/img/logos-2x-s25bcb581ba.v4d6db692.png);background-position:0 -231.5px;-webkit-background-size:306px,auto;-moz-background-size:306px,auto;-o-background-size:306px,auto;background-size:306px,auto}}.widget.trending-dicussions ul{width:250px;margin:0 auto;padding:0}.widget.trending-dicussions ul li{margin:0 0 20px;list-style:none;padding:0;text-align:center;background:0}.widget.trending-dicussions ul li h3{font-size:13px;font-weight:400;margin:15px 0 6px}.widget.trending-dicussions ul li h3 a,.widget.trending-dicussions ul li h3 a:visited{color:#000}.widget.trending-dicussions ul li .byline{font-size:10px;color:#666;margin:0}.widget.trending-dicussions ul li .comment-count{font-size:17px;padding:3px 5px 0;position:relative;display:inline-block}.widget.trending-dicussions ul li .comment-count:after{position:absolute;bottom:-8px;right:0;left:auto;content:"";width:15px;height:8px;background-color:transparent;background-repeat:no-repeat;background-position:-2px -87px;background-image:url(http://www.therapyinsider.com/img/ribbongles.v51a515f2.png)}@media only screen and (-webkit-min-device-pixel-ratio:1.3),only screen and (min-resolution:124.8dpi){.widget.trending-dicussions ul li .comment-count:after{background-image:url(http://www.therapyinsider.com/img/ribbongles@2x.vd7b372c2.png);-webkit-background-size:40px 97px;-moz-background-size:40px 97px;background-size:40px 97px}}.widget.trending-dicussions .read-more a{background:url(http://www.therapyinsider.com/img/more-button.v85c6db42.png);width:52px;height:51px;text-indent:-9000px;display:block;margin:30px auto}body .heat3{background:#4a8813;border-color:#192f06}body .heat4{background:#95ae20;border-color:#4b5810}body .heat5{background:#ffd800;border-color:#998200;text-shadow:0 0 2px #d4bc01;color:#000 !important}body .heat6{background:#ffb400;border-color:#996c00}body .heat7{background:#fb9503;border-color:#965902}body .heat8{background:#fb7203;border-color:#964402}body .heat9{background:#fa602a;border-color:#ba3304}body .heat10{background:#fa4b2a;border-color:#ba2104}body .heat10.comment-count{text-shadow:none;color:#fff}body .heat0.comment-count,body .heat1.comment-count,body .heat2.comment-count,body .heat3.comment-count,body .heat4.comment-count,body .heat7.comment-count,body .heat8.comment-count,body .heat9.comment-count,body .heat10.comment-count{text-shadow:none;color:#fff}body .heat5.comment-count,body .heat6.comment-count{text-shadow:none;color:#000}a:hover,a:active,a:focus{text-decoration:underline;outline:0}
+.pagination{padding:30px;text-align:center;font-size:24px;font-family:ff-din-web-condensed,helvetica,sans-serif;text-transform:uppercase}.pagination p{font-family:ff-din-web-condensed,helvetica,sans-serif}.pagination a,.pagination span{padding:0 6px}
+.ja-zin h4.ja-zintitle a {
+  display: none;
+}
+
+.well {
+    	min-height: 20px;
+		padding: 19px;
+		margin-bottom: 20px;
+		background-color: #f5f5f5;
+		border: 1px solid #e3e3e3;
+		-webkit-border-radius: 5px;
+		-moz-border-radius: 5px;
+		border-radius: 5px;
+		-webkit-box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.05);
+		-moz-box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.05);
+		box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.05);
+	}
+	
+	.well-small {
+		padding: 9px;
+		-webkit-border-radius: 5px;
+		-moz-border-radius: 5px;
+		border-radius: 5px;
+	}
+	.title-box {
+    	border: 1px solid #13adef; 
+		-moz-border-top-left-radius: 5px; 
+		-moz-border-top-right-radius: 5px; 
+		border-top-left-radius: 5px; 
+		border-top-right-radius: 5px; 
+		background-color: #13adef;
+		margin: -10px -10px 10px -10px;
+	}
+	.title-box-sub {
+		margin: 5px 10px 5px 10px;
+		color: #fff;
+		font-size: 17px;
+	}
+	p.field-title {
+		font-size: 12px;
+		margin: 0px 0px 10px 2px;
+	}
+	
+textarea, input[type="text"], input[type="password"], input[type="datetime"], input[type="datetime-local"], input[type="date"], input[type="month"], input[type="time"], input[type="week"], input[type="number"], input[type="email"], input[type="url"], input[type="search"], input[type="tel"], input[type="color"], .uneditable-input {
+background-color: #ffffff;
+border: 1px solid #cccccc;
+-webkit-box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.075);
+-moz-box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.075);
+box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.075);
+-webkit-transition: border linear .2s, box-shadow linear .2s;
+-moz-transition: border linear .2s, box-shadow linear .2s;
+-o-transition: border linear .2s, box-shadow linear .2s;
+transition: border linear .2s, box-shadow linear .2s;
+}
+
+.input-append input[class*="span"], .input-append .uneditable-input[class*="span"], .input-prepend input[class*="span"], .input-prepend .uneditable-input[class*="span"], .row-fluid input[class*="span"], .row-fluid select[class*="span"], .row-fluid textarea[class*="span"], .row-fluid .uneditable-input[class*="span"], .row-fluid .input-prepend [class*="span"], .row-fluid .input-append [class*="span"] {
+display: inline-block;
+}
+
+input[class*="span"], select[class*="span"], textarea[class*="span"], .uneditable-input[class*="span"], .row-fluid input[class*="span"], .row-fluid select[class*="span"], .row-fluid textarea[class*="span"], .row-fluid .uneditable-input[class*="span"] {
+float: none;
+margin-left: 0;
+width: 174px;
+}
+
+select, textarea, input[type="text"], input[type="password"], input[type="datetime"], input[type="datetime-local"], input[type="date"], input[type="month"], input[type="time"], input[type="week"], input[type="number"], input[type="email"], input[type="url"], input[type="search"], input[type="tel"], input[type="color"], .uneditable-input {
+display: inline-block;
+height: 20px;
+padding: 4px 6px;
+margin-bottom: 10px;
+font-size: 14px;
+line-height: 20px;
+color: #555555;
+-webkit-border-radius: 4px;
+-moz-border-radius: 4px;
+border-radius: 4px;
+vertical-align: middle;
+}
+
+.btn-info {
+color: #ffffff;
+text-shadow: 0 -1px 0 rgba(0, 0, 0, 0.25);
+background-color: #49afcd;
+background-image: -moz-linear-gradient(top, #5bc0de, #2f96b4);
+background-image: -webkit-gradient(linear, 0 0, 0 100%, from(#5bc0de), to(#2f96b4));
+background-image: -webkit-linear-gradient(top, #5bc0de, #2f96b4);
+background-image: -o-linear-gradient(top, #5bc0de, #2f96b4);
+background-image: linear-gradient(to bottom, #5bc0de, #2f96b4);
+background-repeat: repeat-x;
+filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#ff5bc0de', endColorstr='#ff2f96b4', GradientType=0);
+border-color: #2f96b4 #2f96b4 #1f6377;
+border-color: rgba(0, 0, 0, 0.1) rgba(0, 0, 0, 0.1) rgba(0, 0, 0, 0.25);
+filter: progid:DXImageTransform.Microsoft.gradient(enabled = false);
+}
+
+.btn {
+display: inline-block;
+padding: 4px 12px;
+margin-bottom: 0;
+font-size: 14px;
+line-height: 20px;
+text-align: center;
+vertical-align: middle;
+cursor: pointer;
+color: #333333;
+text-shadow: 0 1px 1px rgba(255, 255, 255, 0.75);
+background-color: #f5f5f5;
+background-image: -moz-linear-gradient(top, #ffffff, #e6e6e6);
+background-image: -webkit-gradient(linear, 0 0, 0 100%, from(#ffffff), to(#e6e6e6));
+background-image: -webkit-linear-gradient(top, #ffffff, #e6e6e6);
+background-image: -o-linear-gradient(top, #ffffff, #e6e6e6);
+background-image: linear-gradient(to bottom, #ffffff, #e6e6e6);
+background-repeat: repeat-x;
+filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#ffffffff', endColorstr='#ffe6e6e6', GradientType=0);
+border-color: #e6e6e6 #e6e6e6 #bfbfbf;
+border-color: rgba(0, 0, 0, 0.1) rgba(0, 0, 0, 0.1) rgba(0, 0, 0, 0.25);
+filter: progid:DXImageTransform.Microsoft.gradient(enabled = false);
+border: 1px solid #cccccc;
+border-bottom-color: #b3b3b3;
+-webkit-border-radius: 4px;
+-moz-border-radius: 4px;
+border-radius: 4px;
+-webkit-box-shadow: inset 0 1px 0 rgba(255,255,255,.2), 0 1px 2px rgba(0,0,0,.05);
+-moz-box-shadow: inset 0 1px 0 rgba(255,255,255,.2), 0 1px 2px rgba(0,0,0,.05);
+box-shadow: inset 0 1px 0 rgba(255,255,255,.2), 0 1px 2px rgba(0,0,0,.05);
+}

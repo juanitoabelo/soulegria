@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='UTF-8'?>
+
+<definitions name="SoapToPost" 
+
+targetNamespace="urn:SoapToPost" 
+	xmlns:typens="urn:SoapToPost" 
+	xmlns:xsd="http://www.w3.org/2001/XMLSchema" 
+	xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" 
+	xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" 
+	xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" 
+	xmlns="http://schemas.xmlsoap.org/wsdl/">
+	
+	<message name="PostAPI">
+		<part name="myData" type="xsd:anyType"></part>
+		<part name="myAPI" type="xsd:string"></part>
+	</message>
+	
+	<message name="PostAPIResponse">
+		<part name="result" type="xsd:string"></part>
+	</message>
+	
+	<message name="doCURL">
+		<part name="postURL" type="xsd:string"></part>
+		<part name="postVarList" type="xsd:string"></part>
+	</message>
+	
+	<message name="doCURLResponse">
+		<part name="result" type="xsd:string"></part>
+	</message>
+	
+	<portType name="SoapToPostPortType">
+		<operation name="PostAPI">
+			<input message="typens:PostAPI"></input>
+			<output message="typens:PostAPIResponse"></output>
+		</operation>
+		<operation name="doCURL">
+			<input message="typens:doCURL"></input>
+			<output message="typens:doCURLResponse"></output>
+		</operation>
+	</portType>
+	
+	<binding name="SoapToPostBinding" type="typens:SoapToPostPortType">
+		<soap:binding style="rpc" transport="http://schemas.xmlsoap.org/soap/http"></soap:binding>
+		<operation name="PostAPI">
+			<soap:operation soapAction="urn:SoapToPostAction"></soap:operation>
+			<input>
+				<soap:body namespace="urn:SoapToPost" use="encoded" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"></soap:body>
+			</input>
+			<output>
+				<soap:body namespace="urn:SoapToPost" use="encoded" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"></soap:body>
+			</output>
+		</operation>
+		<operation name="doCURL">
+			<soap:operation soapAction="urn:SoapToPostAction"></soap:operation>
+			<input>
+				<soap:body namespace="urn:SoapToPost" use="encoded" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"></soap:body>
+			</input>
+			<output>
+				<soap:body namespace="urn:SoapToPost" use="encoded" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"></soap:body>
+			</output>
+		</operation>
+	</binding>
+	
+	<service name="SoapToPostService">
+		<port name="SoapToPostPort" binding="typens:SoapToPostBinding">
+			<soap:address location="/api/soaptopost.php"></soap:address>
+		</port>
+	</service>
+</definitions>

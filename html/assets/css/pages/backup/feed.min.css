@@ -1,0 +1,72 @@
+/*\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\
+  FEED PAGES CSS FOR CANOPY
+////////////////////////////////*/
+#page-header.feed{margin-bottom:0}
+#page-header.feed h1{font-size:2.6rem}
+#page-header.feed h1::after{display:none}
+.feed .feedlist_wrap .blog-article::after{display:none}
+.feed #page_article_widget .blog-article-details{margin-bottom:5rem}
+.feed #page_article_widget .blog-article-thumbnail .date{min-width:55px;font-size:2.1rem;bottom:0;left:0;padding:1rem .2rem 0 .5rem}
+.feed #page_article_widget .blog-article-thumbnail .date small{font-size:1.2rem;margin:.1rem 0 .3rem .1rem}
+
+/**===== feed page subnav =====**/
+#feed_subnav{margin-bottom:6rem}
+#feed_subnav a{display:block;font-size:1.8rem;color:#222}
+#feed_subnav a:hover,#feed_subnav a.active{text-shadow:.1rem .1rem rgba(0,0,0,.25);color:#fff}
+@media (min-width:768px) {
+	#feed_subnav [class^="col"].wrap{display:-ms-flexbox!important;display:-webkit-box!important;display:flex!important;-ms-flex-align:stretch!important;-webkit-box-align:stretch!important;align-items:stretch!important}
+	#feed_subnav a{font-size:1.6rem}
+	#feed_subnav a.active::after{position:absolute;width:58px;height:30px;background-image:url('/img/icons/caret-up.png');background-size:60%;background-repeat:no-repeat;background-position:center;top:2.5rem;left:0;right:0;margin:0 auto;content:""}
+}
+@media (max-width:767.98px) {
+	#feed_subnav a{position:relative;margin-bottom:.5rem}
+	#feed_subnav [class^="col"].nav_item:last-child a{margin-bottom:0}
+	#feed_subnav a::before{position:absolute;width:50%;border-bottom:1px dashed;bottom:-.3rem;left:0;right:0;margin:0 auto;content:""}
+	#feed_subnav [class^="col"].nav_item:last-child a::before{border-bottom:none}
+	#feed_subnav a:not(.active)::after{position:relative;display:inline-block;font-family:'Font Awesome 5 Pro',FontAwesome;top:-.1rem;right:-.5rem;content:"\f0da"}
+}
+
+/**===== author feed page settings =====**/
+.feed.auth_feed .author_box{position:relative;width:100%;border:1px solid #ccc;padding:1.5rem;margin:0 auto 5rem}
+.feed.auth_feed .author_box h4{font-size:1.6rem;font-weight:500;margin:0 auto .8rem}
+.feed.auth_feed .author_box h4 span{font-weight:600}
+.feed.auth_feed .author_box img{display:block;width:74%;height:auto}
+.feed.auth_feed .author_box .social_wrap{font-size:1.8rem;font-weight:400}
+.feed.auth_feed .author_box .social_wrap a{display:inline-block;margin-left:1rem}
+.feed.auth_feed .author_box .social_wrap a i{font-size:2.4rem}
+.feed.auth_feed .author_box p{font-size:1.4rem;font-style:italic;line-height:1.4;margin-bottom:0}
+
+@media (min-width:1200px) {
+	/**----- *responsive* feed page -----**/
+	.feed.auth_feed .author_box [class^="col-"].left{-ms-flex:0 0 14%;-webkit-box-flex:0;flex:0 0 14%;max-width:14%}
+	.feed.auth_feed .author_box [class^="col-"].right{-ms-flex:0 0 86%;-webkit-box-flex:0;flex:0 0 86%;max-width:86%}
+}
+@media (min-width:992px) {
+	/**----- *responsive* feed page -----**/
+	.feed #page_article_widget .blog-article-details h4{min-height:70px}
+	.feed.auth_feed #page_article_widget .blog-article-details{padding-left:0}
+	.feed.auth_feed .author_box [class^="col-"].right{padding-left:0}
+	.feed.auth_feed .author_box img{width:auto;height:115px}
+	.feed.auth_feed .author_box h4{font-size:2rem;margin-bottom:1rem}
+	.feed.auth_feed .author_box .social_wrap{margin-bottom:1rem}
+	.feed.auth_feed .author_box p{font-size:1.5rem}
+}
+@media (min-width:768px) and (max-width:991.98px) {
+	/**----- *responsive* feed page -----**/
+	.feed.auth_feed #page_article_widget .author_box .row{margin-right:0;margin-left:0}
+	.feed.auth_feed .author_box [class^="col-"].right{padding-left:1.5rem}
+	.feed.auth_feed .author_box img{width:auto;height:100px}
+	.feed.auth_feed .author_box h4{margin:-.3rem auto .6rem}
+	.feed.auth_feed .author_box .social_wrap{margin-bottom:.8rem}
+}
+@media (min-width:576px) and (max-width:767.98px) {
+	/**----- *responsive* feed page -----**/
+	.feed.auth_feed .author_box [class^="col-"].right{padding-left:1.5rem}
+	.feed.auth_feed .author_box img{width:100%}
+	.feed.auth_feed .author_box h4{margin:-.3rem auto .6rem}
+	.feed.auth_feed .author_box .social_wrap{margin-bottom:.8rem}
+}
+@media (min-width:480px) {
+	/**----- *responsive* feed page -----**/
+	.feed.auth_feed .author_box h4{font-size:1.8rem}
+}

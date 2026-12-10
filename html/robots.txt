@@ -1,0 +1,13 @@
+User-agent: *
+
+Allow: /
+
+Disallow: /FeedItem/Rules-For-SEO-The-Quick-And-Simple-List/
+Disallow: /Feed/Listing-Widgets/
+Disallow: /demo/
+Disallow: /demo*/
+Disallow: /login/
+Disallow: /login*/
+Disallow: /brief/
+
+Sitemap: /sitemap.xml

@@ -1,0 +1,998 @@
+/*\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\
+	CUSTOM CSS FOR CANOPY
+//////////////////////////////*/
+body{font-size:1.5rem;font-weight:400;line-height:1.45}
+h1,h2,h3,h4,h5,h6{font-weight:700}
+h1,h2,h3{line-height:1.2;margin:1.5rem auto 2rem}
+h1{font-size:3.2rem}
+h2{font-size:2.8rem}
+h3{font-size:2.4rem}
+h4,h5,h6{line-height:1.4;margin:1.5rem auto}
+h4{font-size:2rem}
+h5{font-size:1.8rem}
+h6{font-size:1.7rem}
+ul li,ol li{font-size:1.6rem}
+p{font-size:1.6rem}
+
+/*=========================
+*** CUSTOM FONT STYLES ***
+=========================*/
+:root{
+--font_family_heading:"Montserrat",sans-serif;
+--font_family_condensed:sans-serif;
+--font_family_body:"Open Sans",sans-serif;
+--font_family_serif:"Volkhov",serif;
+--font_family_script:cursive;
+--font_family_awesome:"Font Awesome 5 Pro","Font Awesome 5 Brands","Font Awesome 5 Duotone",FontAwesome;
+}
+/**=== Headings/Titles Font ===**/
+h1,h2,h3,h4,h5,h6,
+.blog-article-details p.post-title,
+.comment-author .fn,
+.countdown>div,
+.filter li a,
+.nav-tabs>li>.nav-link,
+.pagination li a,
+.process-steps .step>a,
+.progress-bar span,
+.progress-bar-title,
+.project-details li span,
+.service-box.style-2 .service-box-content>a,
+.service-box.style-5 .service-box-content>a,
+.subtopHeading,
+.tp-caption.text,
+.tp-caption.text-highlight,
+.tp-caption[class*="title"],
+.widget-contact ul li span,
+.widget-recent-posts h4 a.post-title,
+.widget-recent-posts ul li .post-title,
+[class*="counter-"],
+blockquote footer,
+div .date,
+#page-header.geocat h2,
+#page-content .dailyQuote blockquote a{font-family:var(--font_family_heading)}
+.font-heading,[class*="font-heading-"],.montserrat{font-family:var(--font_family_heading)!important}
+/**=== Main Body Font ===**/
+body,p,ul li,ol li,em,strong,
+[class^="btn"],
+.blog-article-details blockquote::before,
+.menu li a,
+.menu>li>a,
+.mega_menu>li h5,
+.panel-title a::before,
+#header-top .widget-contact ul li span,
+#mobile-menu>li>a{font-family:var(--font_family_body)}
+.font-body,[class*="font-body-"],.open_sans{font-family:var(--font_family_body)!important}
+.font-condensed,[class*="font-condensed-"]{font-family:var(--font_family_condensed)!important}
+/**=== Serif Font (quotes, blockquotes) ===**/
+[class*="quo"],
+[class*="headline"] p,
+.about-me-details p,
+.blog-article .date small,
+.blog-article-details h6,
+.comment-author .says,
+.comment-metadata a,
+.pie-chart-details p,
+.portfolio-item-description p,
+.price-plan-header h1 small,
+.dropcap,
+.reply,
+.testimonial>p,
+.testimonial blockquote,
+.testimonial blockquote p,
+.text-italic,
+.timeline .awards,
+.timeline .period,
+.tp-caption.text-2,
+.tp-caption.text-white,
+.widget-recent-posts ul li .post-date,
+.widget.widget-recent-posts .date small,
+h2.headline-2,
+aside #sm_widget .pub_date,
+blockquote footer small,
+blockquote,
+#page-header h2.headline-2,
+#page-header h3{font-family:var(--font_family_serif);font-style:italic}
+.font-serif,[class*="font-serif-"],.volkhov{font-family:var(--font_family_serif)!important}
+/**=== Script/Alternate Font(s) ===**/
+.font-script,[class*="font-script-"],.dolce{font-family:var(--font_family_script)!important}
+.font-awesome,[class*="font-awesome-"]{font-family:var(--font_family_awesome)!important}
+/**----- Font Classes -----**/
+.font-heading-3,.font-body-3,.font-serif-3,.font-script-3,.font-condensed-3,.font-awesome-3{font-weight:300!important}
+.font-heading-4,.font-body-4,.font-serif-4,.font-script-4,.font-condensed-4,.font-awesome-4,
+.font-awesome-5,.font-awesome-6,.font-awesome-7,.font-awesome-8{font-weight:400!important}
+.font-heading-5,.font-body-5,.font-serif-5,.font-script-5,.font-condensed-5{font-weight:500!important}
+.font-heading-6,.font-body-6,.font-serif-6,.font-script-6,.font-condensed-6{font-weight:600!important}
+.font-heading-7,.font-body-7,.font-serif-7,.font-script-7,.font-condensed-7{font-weight:700!important}
+.font-heading-8,.font-body-8,.font-serif-8,.font-script-8,.font-condensed-8{font-weight:800!important}
+.font-heading-9,.font-body-9,.font-serif-9,.font-script-9,.font-condensed-9,.font-awesome-9{font-weight:900!important}
+[class*="font-heading"].italic,[class*="font-body"].italic,[class*="font-serif"].italic,[class*="font-script"].italic,[class*="font-condensed"].italic{font-style:italic!important}
+
+/*==========================
+*** CUSTOM COLOR STYLES ***
+==========================*/
+:root{
+--pri_color:#58646c;
+--pri_color_s1:#465056;
+--pri_color_s2:#353c41;
+--pri_color_s3:#2c3236;
+--pri_color_s4:#23282b;
+--pri_color_s5:#1a1e20;
+--pri_color_t1:#69747b;
+--pri_color_t2:#798389;
+--pri_color_t3:#8a9398;
+--pri_color_t4:#9ba2a7;
+--pri_color_t5:#acb2b6;
+
+--pri_rgb:88,100,108;
+--pri_rgb_s1:70,80,86;
+--pri_rgb_s2:53,60,65;
+--pri_rgb_s3:44,50,54;
+--pri_rgb_s4:35,40,43;
+--pri_rgb_s5:26,30,32;
+--pri_rgb_t1:105,116,123;
+--pri_rgb_t2:121,131,137;
+--pri_rgb_t3:138,147,152;
+--pri_rgb_t4:155,162,167;
+--pri_rgb_t5:172,178,182;
+
+--sec_color:#cf242a;
+--sec_color_s1:#ba2026;
+--sec_color_s2:#a61d22;
+--sec_color_s3:#91191d;
+--sec_color_s4:#7c1619;
+--sec_color_s5:#681215;
+--sec_color_t1:#d43a3f;
+--sec_color_t2:#d95055;
+--sec_color_t3:#dd666a;
+--sec_color_t4:#e27c7f;
+--sec_color_t5:#e79295;
+
+--sec_rgb:207,36,42;
+--sec_rgb_s1:186,32,38;
+--sec_rgb_s2:166,29,34;
+--sec_rgb_s3:145,25,29;
+--sec_rgb_s4:124,22,25;
+--sec_rgb_s5:104,18,21;
+--sec_rgb_t1:212,58,63;
+--sec_rgb_t2:217,80,85;
+--sec_rgb_t3:221,102,106;
+--sec_rgb_t4:226,124,127;
+--sec_rgb_t5:231,146,149;
+
+--ter_color:#23cf50;
+--ter_color_s1:#20ba48;
+--ter_color_s2:#1ca640;
+--ter_color_s3:#199138;
+--ter_color_s4:#157c30;
+--ter_color_s5:#126828;
+--ter_color_t1:#39d462;
+--ter_color_t2:#4fd973;
+--ter_color_t3:#65dd85;
+--ter_color_t4:#7be296;
+--ter_color_t5:#91e7a8;
+
+--ter_rgb:35,207,80;
+--ter_rgb_s1:32,186,72;
+--ter_rgb_s2:28,166,64;
+--ter_rgb_s3:25,145,56;
+--ter_rgb_s4:21,124,48;
+--ter_rgb_s5:18,104,40;
+--ter_rgb_t1:57,212,98;
+--ter_rgb_t2:79,217,115;
+--ter_rgb_t3:101,221,133;
+--ter_rgb_t4:123,226,150;
+--ter_rgb_t5:145,231,168;
+
+--gray_color:#909fab;
+--gray_color_s1:#737f89;
+--gray_color_s2:#656f78;
+--gray_color_s3:#565f67;
+--gray_color_s4:#485056;
+--gray_color_s5:#2b3033;
+--gray_color_t1:#a6b2bc;
+--gray_color_t2:#bcc5cd;
+--gray_color_t3:#d3d9dd;
+--gray_color_t4:#dee2e6;
+--gray_color_t5:#e9ecee;
+
+--gray_rgb:144,159,171;
+--gray_rgb_s1:115,127,137;
+--gray_rgb_s2:101,111,120;
+--gray_rgb_s3:86,95,103;
+--gray_rgb_s4:72,80,86;
+--gray_rgb_s5:43,48,51;
+--gray_rgb_t1:166,178,188;
+--gray_rgb_t2:188,197,205;
+--gray_rgb_t3:211,217,221;
+--gray_rgb_t4:222,226,230;
+--gray_rgb_t5:233,236,238;
+}
+
+body{color:var(--gray_color_s5);background-color:#fff}
+h1,h2,h3,h4,h5,h6,h1 a,h2 a,h3 a,h4 a,h5 a,h6 a{color:var(--gray_color_s5)}
+a{color:var(--sec_color)}
+a:focus,a:hover{color:var(--ter_color)}
+
+/**=== HEADER-TOP ===**/
+/**---- background color ----**/
+#header-top,
+#header-top .widget-social .dropdown-menu{background-color:var(--pri_color_s3)}
+#header-top .widget-social .dropdown-menu a.dropdown-item:hover{background-color:var(--pri_color)}
+/**---- text/border colors ----**/
+#header-top,
+#header-top .widget a,
+#header-top .widget ul li,
+#header-top .widget ul li a,
+#header-top .widget a.login,
+#header-top .widget-contact ul li::before,
+#header-top .widget-archives ul li::after,
+#header-top .widget-categories ul li::after,
+#header-top .widget-social a.dropdown-toggle,
+#header-top .widget-social a.dropdown-toggle:hover,
+#header-top .widget-social .dropdown-menu a.dropdown-item:hover,
+#header-top .widget-social .dropdown-menu a.dropdown-item:hover i{color:#fff}
+#header-top .widget-tags a::after{background-color:#fff}
+#header-top .widget-contact ul li.email,
+#header-top .widget-contact ul li.phone{border-right-color:var(--gray_color_s2);border-left-color:var(--gray_color_s2)}
+#header-top .widget-contact ul li.company span::after{border-bottom-color:var(--gray_color_s2)}
+#header-top .widget-contact ul li.email a,
+#header-top .widget-contact ul li.phone a{color:var(--gray_color_t5)}
+/**---- text/border light/hover colors ----**/
+#header-top .widget-tags a:hover,
+#header-top .widget-social .social-media a:hover,
+#header-top .widget-contact ul li.email a:hover,
+#header-top .widget-contact ul li.phone a:hover{color:#fff}
+#header-top .widget-social .dropdown-menu a.dropdown-item,
+#header-top .widget-social .dropdown-menu a.dropdown-item i{color:var(--gray_color_t4)}
+#header-top .widget a:hover{color:var(--gray_color_t3)}
+
+/**=== HEADER MENU/MOBILE-MENU ===**/
+#header,
+#header-sticky{background-color:#fff}
+#header{border-bottom-color:var(--gray_color_t4)}
+#header-sticky a.sticky_contact,
+#header-sticky a.sticky_phone{color:var(--gray_color_s5)}
+#mobile-menu-button{background-color:transparent}
+/**---- dropdown background color ----**/
+#mobile-menu,
+#mobile-menu ul,
+.menu li.dropdown ul{background-color:var(--gray_color_s5)}
+#mobile-menu ul a{background-color:var(--gray_color_s4)}
+.menu li.dropdown ul li>a:hover{background-color:var(--gray_color_s4)}
+/**---- text/border colors ----**/
+.menu>li>a,
+.menu>li.dropdown.caret::after,
+#mobile-menu-button{color:var(--gray_color_s5)}
+.menu li.dropdown ul{border-color:var(--gray_color)}
+.menu li.dropdown ul li>a{border-bottom-color:var(--gray_color_s3)!important}
+.menu li.dropdown ul ul li a{border-left-color:var(--gray_color_s4)!important}
+.menu li.dropdown ul ul li a:hover{border-left-color:var(--gray_color_s4)!important}
+.menu>li.dropdown>ul::before,
+.menu>li.dropdown>ul:hover::before{border-bottom-color:var(--gray_color_s5)!important}
+.sf-arrows .sf-with-ul::before{border-top-color:var(--gray_color_s5)}
+#mobile-menu li a{border-top-color:var(--gray_color_s2)}
+#mobile-menu li.dropdown>a::after{border-top-color:var(--gray_color)}
+#mobile-menu li.dropdown>a.open::after{border-bottom-color:var(--gray_color)}
+.menu>li>a::after{border-bottom-color:var(--sec_color)!important}
+.menu li.dropdown ul li a::after{color:var(--sec_color_t3)}
+/**---- text/border light/hover colors ----**/
+.sf-arrows ul .sf-with-ul::before{border-left-color:var(--gray_color_t1)}
+.sf-arrows>li:hover>.sf-with-ul::before{border-top-color:var(--gray_color_t1)}
+.sf-arrows ul li:hover>.sf-with-ul::before{border-left-color:#fff}
+.menu li ul>li>a{color:var(--gray_color_t1)}
+#mobile-menu li a{color:var(--gray_color_t4)}
+#mobile-menu li.dropdown ul li a{color:var(--gray_color_t5)}
+.menu li.dropdown ul li a:hover,
+.menu li.dropdown ul li.sfHover>a{color:#fff}
+
+/**=== FOOTER ===**/
+/**---- background colors ----**/
+#footer,
+#footer div.widget.widget-recent-posts .date,
+.text-box{background-color:var(--pri_color_s2)}
+#footer .widget-tags a{color:var(--pri_color_s2)}
+/**---- text/border colors ----**/
+#footer .widget-social .social-media a{border-color:var(--gray_color_t1)}
+#footer .widget.widget-recent-posts .btn-link::after,
+#footer .widget-title:not(.subtitle)::after{border-bottom-color:var(--gray_color_t1)}
+#footer,
+#footer a,
+#footer ul li>a,
+#footer .widget-contact ul li a,
+#footer .widget-recent-posts ul li .post-date a,
+#footer div.widget.widget-recent-posts .date{color:var(--gray_color_t1)}
+/**---- text/border light/hover colors ----**/
+#footer .widget.widget-recent-posts .btn-link::before,
+#footer .widget-title:not(.subtitle)::before{border-bottom-color:#fff}
+#footer h1,#footer h1 a,#footer h2,#footer h2 a,#footer h3,#footer h3 a,#footer h4,#footer h4 a,#footer h5,#footer h5 a,#footer h6,#footer h6 a,#footer .widget-contact ul li span,#footer .widget.widget-recent-posts .btn-link,#footer a:hover,#footer .widget-social .social-media a:hover,#footer div.widget.widget-recent-posts:hover .date,#footer .widget-contact ul li a:hover,#footer .widget.widget-recent-posts .btn-link:focus,#footer .widget.widget-recent-posts .btn-link:hover,#footer .latest-posts-slider-navigation .next:hover,#footer .latest-posts-slider-navigation .prev:hover,#footer .widget-tags a:hover{color:#fff}
+
+/**=== FOOTER-BOTTOM ===**/
+/**---- background colors ----**/
+#footer-bottom{background-color:var(--pri_color_s4)}
+#footer-bottom .widget-tags a{color:var(--pri_color_s4)}
+#scroll-up{background-color:var(--pri_color_t5)}
+/**---- text/border colors ----**/
+#footer-bottom .widget-social .social-media a{border-color:var(--gray_color_t3)}
+#footer+#footer-bottom{border-top-color:var(--gray_color_s4)}
+#footer-bottom .widget-pages ul li{border-right-color:var(--gray_color_t3)}
+#footer-bottom,#footer-bottom a,#footer-bottom .widget-pages ul li .powered a:hover,#footer-bottom .widget-pages p{color:var(--gray_color_t1)}
+/**---- text/border light/hover colors ----**/
+#scroll-up,
+#scroll-up:hover,
+#footer-bottom a:hover,
+#footer-bottom .widget-tags a:hover,
+#footer-bottom .widget-social .social-media a:hover{color:#fff}
+#scroll-up:hover{background-color:var(--ter_color)}
+/* --- red frog brand color --- */
+#footer-bottom .widget-pages ul li .powered a{color:#cf242a}
+
+/**------------------------------------------------------
+Header Dark/Transparent/Radius Settings
+- there are two rows/sections in the header; #header-top and #header (nav menu).
+- for light #top-header, add class "light" to <div id="header-top"> div.
+- for dark #header (nav menu), add class "header_dark" to <body> tag.
+- to make dark #header section transparent, replace "header_dark" with "header_trans" in <body> tag (also, add "light" for white text).
+- to make sticky-header dark, add class "sticky_header_dark" to <body> tag.
+------------------------------------------------------**/
+#header-top.light,
+#header-top.light .widget-social .dropdown-menu{background-color:#fff}
+#header-top.light,
+#header-top.light .widget a,
+#header-top.light .widget ul li,
+#header-top.light .widget ul li a,
+#header-top.light .widget a.login,
+#header-top.light .widget-contact ul li::before,
+#header-top.light .widget-archives ul li::after,
+#header-top.light .widget-categories ul li::after,
+#header-top.light .widget-social .dropdown-menu,
+#header-top.light .widget-social a.dropdown-toggle,
+#header-top.light .widget-social a.dropdown-toggle:hover,
+#header-top.light .widget-social .dropdown-menu a.dropdown-item:hover,
+#header-top.light .widget-social .dropdown-menu a.dropdown-item:hover i{color:var(--gray_color_s5)}
+#header-top.light .widget-social .dropdown-menu a.dropdown-item{color:var(--pri_color_t2)}
+#header-top.light .widget-social a{color:var(--pri_color)}
+#header-top.light .widget-contact ul li.email a,
+#header-top.light .widget-contact ul li.phone a,
+#header-top.light .widget-tags a:hover,
+#header-top.light .widget-social .social-media a:hover,
+#header-top.light .widget-contact ul li.email a:hover,
+#header-top.light .widget-contact ul li.phone a:hover{color:var(--sec_color)}
+#header-top.light .widget-social .dropdown-menu a.dropdown-item:hover{background-color:var(--gray_color_t5)}
+#header-top.light .widget-social .dropdown-menu a.dropdown-item i{color:inherit}
+#header-top.light .widget-contact ul li.company span::after{border-bottom-color:var(--gray_color_t2)}
+.header_dark #header,
+.header_dark #header-sticky{background-color:var(--gray_color_s5)}
+.header_dark #mobile-menu,
+.header_dark #mobile-menu ul,
+.header_dark .menu li.dropdown ul{background-color:var(--gray_color_s4)}
+.header_dark .menu>li.dropdown>ul::before,
+.header_dark .menu>li.dropdown>ul:hover::before{border-bottom-color:var(--gray_color_s4)!important}
+.header_dark .menu li.dropdown ul li>a{border-bottom-color:var(--gray_color_s3)!important}
+.header_dark .menu li.dropdown ul li>a:hover{background-color:var(--gray_color_s3)}
+.header_dark .menu li.dropdown ul ul li a{border-left-color:var(--gray_color_s3)!important}
+.header_dark .menu li.dropdown ul ul li a:hover{border-left-color:var(--gray_color_s3)!important}
+.header_dark #mobile-menu ul a{background-color:var(--gray_color_s3)}
+.header_dark .menu li ul>li>a{color:var(--gray_color_t3)}
+.header_dark .menu>li>a,
+.header_dark .menu>li.dropdown.caret::after,
+.header_dark #mobile-menu-button,
+.header_dark #header-sticky a.sticky_contact,
+.header_dark #header-sticky a.sticky_phone{color:#fff}
+.header_trans #header{background-color:transparent}
+.header_trans.light #header .menu>li>a,
+.header_trans.light #header .menu>li.dropdown.caret::after,
+.header_trans.light #header #mobile-menu-button{color:#fff}
+.sticky_header_dark #header-sticky,
+.sticky_header_dark #header-sticky .menu li.dropdown ul{background-color:var(--gray_color_s5)}
+.sticky_header_dark #header-sticky[style*="block"]+#mobile-menu,
+.sticky_header_dark #header-sticky[style*="block"]+#mobile-menu ul,
+.sticky_header_dark #header-sticky .menu li.dropdown ul{background-color:var(--gray_color_s4)}
+.sticky_header_dark #header-sticky .menu>li.dropdown>ul::before,
+.sticky_header_dark #header-sticky .menu>li.dropdown>ul:hover::before{border-bottom-color:var(--gray_color_s4)!important}
+.sticky_header_dark #header-sticky .menu li.dropdown ul li>a{border-bottom-color:var(--gray_color_s3)!important}
+.sticky_header_dark #header-sticky .menu li.dropdown ul li>a:hover{background-color:var(--gray_color_s3)}
+.sticky_header_dark #header-sticky .menu li.dropdown ul ul li a{border-left-color:var(--gray_color_s3)!important}
+.sticky_header_dark #header-sticky .menu li.dropdown ul ul li a:hover{border-left-color:var(--gray_color_s3)!important}
+.sticky_header_dark #header-sticky[style*="block"]+#mobile-menu ul a{background-color:var(--gray_color_s3)}
+.sticky_header_dark #header-sticky .menu li ul>li>a{color:var(--gray_color_t3)}
+.sticky_header_dark #header-sticky .menu>li>a,
+.sticky_header_dark #header-sticky .menu>li.dropdown.caret::after,
+.sticky_header_dark #header-sticky #mobile-menu-button,
+.sticky_header_dark #header-sticky a.sticky_contact,
+.sticky_header_dark #header-sticky a.sticky_phone{color:#fff}
+
+/**=== COLOR TRANSPARENT ===**/
+.full-section-overlay-color.border,.menu_radius #header-sticky .menu li.dropdown ul ul,.menu_radius #header-sticky .menu li.dropdown ul,.menu_radius .menu li.dropdown ul ul,.menu_radius .menu li.dropdown ul,.menu_trans #header-sticky .menu li.dropdown ul ul,.menu_trans #header-sticky .menu li.dropdown ul,.menu_trans .menu li.dropdown ul ul,.menu_trans .menu li.dropdown ul,.modal.cover .modal-footer button,.modal.cover .modal-footer,.modal.cover .modal-header,.nav-tabs>li>.nav-link:focus,.nav-tabs>li>.nav-link:hover,.pagination li a,.panel,.panel-heading,.tabs.style-3 .nav-tabs>li>.nav-link,.tabs.style-4 .nav-tabs>li>.nav-link,aside [class*="widget"] .widget-title,#header-sticky a.sticky_contact,#header-sticky a.sticky_phone,#mobile-menu #search-form-container{background-color:transparent}
+
+/**=== PRIMARY COLOR (DARK) ===**/
+.bg-primary,
+.btn-primary,
+.btn-secondary:hover{background-color:var(--pri_color)!important}
+.btn-primary.active,
+.btn-primary:active,
+.btn[class^="btn"]:active,
+.btn[class^="btn"]:active:hover,
+.btn[class^="btn"]:focus,
+.contact-form-container #contact-form input[type="submit"],
+.contact-form-container #contact-form input[type="submit"]:hover,
+.first-half,
+.full-section.dark-section,
+.panel-title a:hover::before,
+.panel-title a[aria-expanded="true"]::before,
+.price-plan-header::before,
+.service-box.style-1.dark::before,
+.service-box.style-3:hover>i::after,
+.tabs.style-2 .nav-tabs>li>.nav-link.active,
+.tabs.style-2 .nav-tabs>li>.nav-link.active:focus,
+.test_cta_button:hover,
+.text-box.default,
+.tp-bullets.custom .tp-bullet,
+.tp-caption.text-highlight,
+.tp-leftarrow.custom,
+.tp-rightarrow.custom,
+#contactModal #contact_form input[type="submit"],
+#page-content div.tabs .service-box.style-5 .service-box-content>a.btn::after,
+#page-header .go-to-section,
+#section-16 i,
+#section-2,
+#section-3,
+#section-4,
+#section-9,
+a.read_more,
+a.read_more:hover,
+aside .widget.widget-form .widget-title{background-color:var(--pri_color)}
+.light_primary,
+a.rf_btn.dark_primary:hover,
+a.rf_btn.light_primary:hover,
+a.rf_btn.primary_dark,
+a.rf_btn.primary_light,
+input.rf_btn.dark_primary:hover,
+input.rf_btn.light_primary:hover,
+input.rf_btn.primary_dark,
+input.rf_btn.primary_light{color:#fff;background-color:var(--pri_color)}
+[class*="section_divider"].primary,.section_overlay,.section_overlay_5,[class*="section_overlay_"]{background-color:var(--pri_color)!important}
+#call_to_action{background-color:var(--pri_color_s2)}
+
+.clr-primary,
+.about-me:hover .about-me-details h4,
+.blog-article-details h6 a:hover,
+.full-section.dark-section .price-plan .btn:hover,
+.full-section.dark-section .price-plan-header h1,
+.full-section.dark-section .widget-recent-posts ul li .post-title:hover,
+.full-section.dark-section a:hover,
+.mega_menu>li a:hover h5,
+.menu li.search a:hover,
+.panel-title a:hover,
+.panel-title a[aria-expanded="true"],
+.portfolio-item-hover a:hover,
+.price-plan-header h1,
+.searchboxcontent .subtopHeading,
+.service-box.style-1:hover .service-box-content h4 a,
+.service-box.style-1:hover .service-box-content h4 a::after,
+.service-box.style-1:hover .service-box-content h4 a:hover,
+.service-box.style-1:hover>i,
+.service-box.style-2 .service-box-content>a::after,
+.service-box.style-2:hover .service-box-content>a:hover,
+.service-box.style-2:hover>i,
+.service-box.style-4:hover>i,
+.service-box.style-5 .service-box-content>a::after,
+.service-box.style-5:hover .service-box-content>a:hover,
+.service-box.style-5:hover>i,
+.tabs.style-3 .nav-tabs>li:not(.active)>a:hover,
+.tabs.style-3 .nav-tabs>li>.nav-link.active,
+.tabs.style-3 .nav-tabs>li>.nav-link.active:hover,
+.tabs.style-4 .nav-tabs>li:not(.active)>a:hover,
+.tabs.style-4 .nav-tabs>li>.nav-link.active,
+.tabs.style-4 .nav-tabs>li>.nav-link.active:focus,
+.tabs.style-4 .nav-tabs>li>.nav-link.active:hover,
+.text-parallax-content,
+.widget-archives ul li::after,
+.widget-categories ul li::after,
+.widget-metadata ul li a:hover,
+.widget-pages ul li a:hover,
+.widget-recent-posts ul li .post-title:hover,
+.widget-recent-posts:hover .date,
+#auth.widgetwrap:hover div.meta span.section a,
+#feed.widgetwrap:hover div.meta span.author a,
+#page-content .dailyQuote blockquote a,
+#page-content .dailyQuote span a,
+#page-content .dailyQuote span i,
+#page-content .service-box-content h4 a:focus,
+#page-content .service-box-content h4 a:hover,
+#page-content .service-box-content h5 a:hover,
+#page-content .widget-contact ul li.address::before,
+#page-content .widget-contact ul li.email::before,
+#page-content .widget-contact ul li.phone::before,
+#page-content.home #company_info .headline h3 span,
+#page-content.pages_full #contact .widget-contact ul li.phone a,
+#page_listings .listingTitle a,
+#section-16 h1,
+#section-16 i,
+#section-17 h1{color:var(--pri_color)}
+
+.bdr-primary,
+.btn-primary,
+.btn-secondary:hover,
+.btn-primary.active,
+.btn-primary:active,
+.countdown .counter,
+.service-box.style-4:hover>i,
+.tabs.style-2 .nav-tabs,
+.test_cta_button:hover{border-color:var(--pri_color)}
+.panel-group .panel-heading+.panel-collapse>.list-group,
+.panel-group .panel-heading+.panel-collapse>.panel-body,
+.price-plan-list,
+.tabs.style-1 .nav-tabs>li>.nav-link.active,
+.tabs.style-1 .nav-tabs>li>.nav-link.active:focus,
+.tabs.style-1 .nav-tabs>li>.nav-link.active:hover{border-top-color:var(--pri_color)}
+.commentform-title::after,
+.commentlist-title::after,
+.counter-value::after,
+.filter li a::after,
+.tabs.style-3 .nav-tabs>li>.nav-link.active::after,
+.tabs.style-3 .nav-tabs>li>.nav-link::after,
+.tabs.style-4 .nav-tabs>li>.nav-link.active::after,
+.tabs.style-4 .nav-tabs>li>.nav-link:hover::after,
+aside [class*="widget"]:not(.widget-form) .widget-title::before{border-bottom-color:var(--pri_color)}
+.price-plan-header::after{border-left-color:var(--pri_color)}
+
+.bg-primary.s1{background-color:var(--pri_color_s1)!important}.bg-primary.s2{background-color:var(--pri_color_s2)!important}.bg-primary.s3{background-color:var(--pri_color_s3)!important}.bg-primary.s4{background-color:var(--pri_color_s4)!important}.bg-primary.s5{background-color:var(--pri_color_s5)!important}.bg-primary.t1{background-color:var(--pri_color_t1)!important}.bg-primary.t2{background-color:var(--pri_color_t2)!important}.bg-primary.t3{background-color:var(--pri_color_t3)!important}.bg-primary.t4{background-color:var(--pri_color_t4)!important}.bg-primary.t5{background-color:var(--pri_color_t5)!important}.clr-primary.s1{color:var(--pri_color_s1)}.clr-primary.s2{color:var(--pri_color_s2)}.clr-primary.s3{color:var(--pri_color_s3)}.clr-primary.s4{color:var(--pri_color_s4)}.clr-primary.s5{color:var(--pri_color_s5)}.clr-primary.t1{color:var(--pri_color_t1)}.clr-primary.t2{color:var(--pri_color_t2)}.clr-primary.t3{color:var(--pri_color_t3)}.clr-primary.t4{color:var(--pri_color_t4)}.clr-primary.t5{color:var(--pri_color_t5)}
+
+/**=== SECONDARY COLOR ===**/
+.bg-secondary,
+.btn-secondary,
+.btn-primary:hover,
+.btn-tertiary:hover{background-color:var(--sec_color)!important}
+.btn-secondary:active,
+.btn-secondary.active,
+.tabs.style-2 .nav-tabs>li>.nav-link:hover,
+.modal .modal-header{background-color:var(--sec_color)}
+.light_secondary,
+a.rf_btn.dark_secondary:hover,
+a.rf_btn.light_secondary:hover,
+a.rf_btn.secondary_dark,
+a.rf_btn.secondary_light,
+input.rf_btn.dark_secondary:hover,
+input.rf_btn.light_secondary:hover,
+input.rf_btn.secondary_dark,
+input.rf_btn.secondary_light{color:#fff;background-color:var(--sec_color)}
+[class*="section_divider"].secondary{background-color:var(--sec_color)!important}
+
+.clr-secondary,
+.blog-article-details h6 a,
+.megamenu-container .section ul li a::after,
+.service-box.style-1>i,
+.service-box.style-1.dark:hover>i,
+h6>a:active,
+h6>a:focus,
+h6>a:hover{color:var(--sec_color)}
+
+.bdr-secondary,
+.btn-secondary,
+.btn-primary:hover,
+.btn-tertiary:hover,
+.btn-secondary:active,
+.btn-secondary.active{border-color:var(--sec_color)}
+.latest-posts-slider-navigation .next::after,
+.latest-posts-slider-navigation .prev::after,
+.testimonials-slider-navigation .next::after,
+.testimonials-slider-navigation .prev::after,
+aside [class*="widget"]:not(.widget-form) .widget-title::after,
+#page-content .geocat_links_wrapper h4,
+#page-content .widget.widget-recent-posts .btn-link::before,
+#page-header.article:hover h1::after,
+#page-header.pages:hover h1::after,
+#page-header.pages_full:hover h1::after,
+#page-header.subtopic:hover h1::after{border-bottom-color:var(--sec_color)}
+
+.bg-secondary.s1{background-color:var(--sec_color_s1)!important}.bg-secondary.s2{background-color:var(--sec_color_s2)!important}.bg-secondary.s3{background-color:var(--sec_color_s3)!important}.bg-secondary.s4{background-color:var(--sec_color_s4)!important}.bg-secondary.s5{background-color:var(--sec_color_s5)!important}.bg-secondary.t1{background-color:var(--sec_color_t1)!important}.bg-secondary.t2{background-color:var(--sec_color_t2)!important}.bg-secondary.t3{background-color:var(--sec_color_t3)!important}.bg-secondary.t4{background-color:var(--sec_color_t4)!important}.bg-secondary.t5{background-color:var(--sec_color_t5)!important}.clr-secondary.s1{color:var(--sec_color_s1)}.clr-secondary.s2{color:var(--sec_color_s2)}.clr-secondary.s3{color:var(--sec_color_s3)}.clr-secondary.s4{color:var(--sec_color_s4)}.clr-secondary.s5{color:var(--sec_color_s5)}.clr-secondary.t1{color:var(--sec_color_t1)}.clr-secondary.t2{color:var(--sec_color_t2)}.clr-secondary.t3{color:var(--sec_color_t3)}.clr-secondary.t4{color:var(--sec_color_t4)}.clr-secondary.t5{color:var(--sec_color_t5)}
+
+/**=== TERTIARY COLOR ===**/
+.bg-tertiary,
+.btn-tertiary{background-color:var(--ter_color)!important}
+.btn-tertiary:active,
+.btn-tertiary.active,
+.btn[class^="btn"]:hover,
+#call_to_action a,
+.service-box.style-3>i::after{background-color:var(--ter_color)}
+[class*="section_divider"].tertiary{background-color:var(--ter_color)!important}
+
+.clr-tertiary,
+.service-box.style-2>i,
+.service-box.style-4>i,
+.service-box.style-5>i,
+.tabs.style-3 .nav-tabs>li>.nav-link:not(.active),
+.tabs.style-4 .nav-tabs>li>.nav-link:not(.active){color:var(--ter_color)}
+
+.bdr-tertiary,
+.btn-tertiary,
+.btn-tertiary:active,
+.btn-tertiary.active,
+.service-box.style-4>i,
+.modal .modal-footer button:hover{border-color:var(--ter_color)}
+
+.bg-tertiary.s1{background-color:var(--ter_color_s1)!important}.bg-tertiary.s2{background-color:var(--ter_color_s2)!important}.bg-tertiary.s3{background-color:var(--ter_color_s3)!important}.bg-tertiary.s4{background-color:var(--ter_color_s4)!important}.bg-tertiary.s5{background-color:var(--ter_color_s5)!important}.bg-tertiary.t1{background-color:var(--ter_color_t1)!important}.bg-tertiary.t2{background-color:var(--ter_color_t2)!important}.bg-tertiary.t3{background-color:var(--ter_color_t3)!important}.bg-tertiary.t4{background-color:var(--ter_color_t4)!important}.bg-tertiary.t5{background-color:var(--ter_color_t5)!important}.clr-tertiary.s1{color:var(--ter_color_s1)}.clr-tertiary.s2{color:var(--ter_color_s2)}.clr-tertiary.s3{color:var(--ter_color_s3)}.clr-tertiary.s4{color:var(--ter_color_s4)}.clr-tertiary.s5{color:var(--ter_color_s5)}.clr-tertiary.t1{color:var(--ter_color_t1)}.clr-tertiary.t2{color:var(--ter_color_t2)}.clr-tertiary.t3{color:var(--ter_color_t3)}.clr-tertiary.t4{color:var(--ter_color_t4)}.clr-tertiary.t5{color:var(--ter_color_t5)}
+
+/**=== SHADES OF GRAY (shade 5) ===**/
+.about-me:hover .about-me-details p,
+.about-me:hover,
+.blog-article-details>a,
+.blog-article:hover .date,
+.blog-article:hover .dropcap,
+.comment-author .fn,
+.comment-metadata a,
+.countdown,
+.filter li a,
+.full-section.dark-section .nav-tabs>li>.nav-link,
+.full-section.dark-section .portfolio-item-hover a:hover,
+.full-section.dark-section .portfolio-item:hover .portfolio-item-thumbnail+.portfolio-item-description,
+.full-section.dark-section .service-box.style-1:hover,
+.full-section.dark-section .widget-tags a,
+.image-box-content,
+.latest-posts-slider-navigation .next:hover,
+.latest-posts-slider-navigation .prev:hover,
+.mega_menu>li h5,
+.nav-tabs>li>.nav-link,
+.nav-tabs>li>.nav-link.active,
+.nav-tabs>li>.nav-link.active:focus,
+.nav-tabs>li>.nav-link.active:hover,
+.pagination li.next a,
+.pagination li.prev a,
+.panel-title a,
+.panel-title a::before,
+.panel-title a:focus,
+.process-steps .step>a,
+.progress-bar span,
+.progress-bar-title,
+.rev-cbutton-light,
+.rev-cbutton-light-sr,
+.social-media a,
+.text-default-color,
+.timeline>li:hover .awards,
+.tp-caption.text,
+.tp-caption.text-2,
+.tp-caption.title,
+.widget-recent-posts ul li .post-title,
+.widget-tags a,
+aside .widget.widget-recent-posts li:hover .date,
+aside [class*="widget"] .widget-title a,
+aside [class*="widget"] .widget-title a:hover,
+aside #sm_widget h4 a,
+aside #sm_widget ul li:hover .row .right>.pub_date,
+#page_article_widget .blog-article-details h4 a,
+#page_article_widget .blog-article-details h4,
+#page_article_widget .headline h2 a,
+#page_article_widget .headline h2,
+#page-content.geocat .widget-recent-posts h4 a.post-title,
+#search-form-container a.search-form-close:hover{color:var(--gray_color_s5)}
+
+a.rf_btn.dark_light:hover,
+a.rf_btn.dark_light:hover,
+a.rf_btn.light_dark,
+a.rf_btn.light_dark,
+a.rf_btn.light_primary,
+a.rf_btn.light_secondary,
+a.rf_btn.primary_light:hover,
+a.rf_btn.secondary_light:hover,
+input.rf_btn.dark_light:hover,
+input.rf_btn.dark_light:hover,
+input.rf_btn.light_dark,
+input.rf_btn.light_dark,
+input.rf_btn.light_primary,
+input.rf_btn.light_secondary,
+input.rf_btn.primary_light:hover,
+input.rf_btn.secondary_light:hover{color:var(--gray_color_s5);background-color:#fff}
+
+.full-section-overlay-color.border,
+.process-steps .step::before,
+.rev-scroll-btn.revs-dark,
+.social-media a{border-color:var(--gray_color_s5)}
+.headline-2::after,
+.modal .modal-header{border-bottom-color:var(--gray_color_s5)}
+.process-steps .step::after{border-left-color:var(--gray_color_s5)}
+
+.btn,
+.full-section-overlay-color,
+.menu li.megamenu .megamenu-container,
+.modal.cover .modal-content,
+.rev-burger span,
+.rev-burger.revb-darkfull,
+.rev-burger.revb-darknoborder span,
+.rev-burger.revb-whitefull span,
+.rev-scroll-btn.revs-dark span,
+.rev-scroll-btn.revs-fulldark,
+.rev-scroll-btn.revs-fullwhite span,
+.tabs.style-2 .nav-tabs>li>.nav-link.active:hover{background-color:var(--gray_color_s5)}
+.light_dark,
+.light_dark,
+a.rf_btn.dark_light,
+a.rf_btn.dark_light,
+a.rf_btn.dark_primary,
+a.rf_btn.dark_secondary,
+a.rf_btn.light_dark:hover,
+a.rf_btn.light_dark:hover,
+a.rf_btn.primary_dark:hover,
+a.rf_btn.secondary_dark:hover,
+input.rf_btn.dark_light,
+input.rf_btn.dark_light,
+input.rf_btn.dark_primary,
+input.rf_btn.dark_secondary,
+input.rf_btn.light_dark:hover,
+input.rf_btn.light_dark:hover,
+input.rf_btn.primary_dark:hover,
+input.rf_btn.secondary_dark:hover{color:#fff;background-color:var(--gray_color_s5)}
+[class*="section_divider"].default{background-color:var(--gray_color_s5)!important}
+
+/**=== SHADES OF GRAY (shade 3) ===**/
+.authorTitle,
+.check-list li a,
+.followMe,
+.price-plan-list>li,
+.sharePost i,
+.sharePost,
+.widget-archives ul li a,
+.widget-categories ul li a,
+.widget-contact ul li a,
+.widget-metadata ul li a,
+.widget-pages ul li a,
+.widget-recent-posts ul li .post-date a,
+input,
+select,
+textarea,
+h6>a,
+div .widgetPage-content>h4,
+div .widgetPage-content>p,
+div .widgetcontent>h4,
+div .widgetcontent>p,
+#page-content .dailyQuote blockquote,
+#search-form #search{color:var(--gray_color_s3)}
+
+.owl-page.active,.owl-page:hover{border-color:var(--gray_color_s3)}
+.about-me:hover .social-links{border-top-color:var(--gray_color_s3)}
+
+/**=== SHADES OF GRAY (shade 1) ===**/
+aside [class*="posts"] .date,
+aside #sm_widget .pub_date{color:var(--gray_color_s1)}
+input[type]:focus,select:focus,textarea:focus{border-color:var(--gray_color_s1)}
+
+div.maha-crumbs,
+#page_article_widget .headline p{color:var(--gray_color)}
+
+/**=== SHADES OF GRAY (tint 1) ===**/
+.about-me .social-links a,
+.about-me,
+.about-me-details p,
+.blog-article .date,
+.blog-article-details h6,
+.comments-likes a,
+.feedlist_wrap .date,
+.headline p,
+.pagination li a,
+.pie-chart-details p,
+.price-plan-header h1 small,
+.timeline .awards,
+.widget.widget-recent-posts .date{color:var(--gray_color_t1)}
+
+.btn.pageIndicator,
+.btn.pageIndicator::after,
+.btn.pageIndicator:active,
+.btn.pageIndicator:active:hover,
+.btn.pageIndicator:focus,
+.btn.pageIndicator:hover,
+.btn.pageIndicator:hover::after,
+.check-list li:hover,
+.pagination li a:hover,
+.pagination li.active a,
+.pagination li.active a:hover,
+.progress-bar,
+.social-media.default-color a:hover,
+.text-highlight,
+.timeline .period::after,
+.tp-bullets.custom .tp-bullet.selected,
+.tp-bullets.custom .tp-bullet:hover,
+.tp-leftarrow.custom:hover,
+.tp-rightarrow.custom:hover,
+.tparrows,
+.widget-calendar table td#today,
+.widget-tags a::after,
+.widget-tags a:hover,
+#thanks #contact a.btn{background-color:var(--gray_color_t1)}
+[class*="section_divider"].gullgray{background-color:#909fab!important}
+
+#search-form #s:focus,.owl-page,.social-media.default-color a:hover{border-color:var(--gray_color_t1)}
+.hr.default-color{border-top-color:var(--gray_color_t1)}
+.panel-title a:hover,
+.panel-title a[aria-expanded="true"],
+.service-box.style-1.dark:hover .service-box-content h4 a::after,
+.service-box.style-1.dark:hover .service-box-content h4::after,
+.title::after,
+#page-content .widget.widget-recent-posts .btn-link::after{border-bottom-color:var(--gray_color_t1)}
+.headline::after{border-left-color:var(--gray_color_t1)}
+
+/**=== SHADES OF GRAY (tint 3) ===**/
+input,form label input,.modal form label input,select,form label select,.modal form label select,textarea,form label textarea,.modal form label textarea,#contactModal #contact_form{border-color:var(--gray_color_t3)}
+
+/**=== SHADES OF GRAY (tint 4) ===**/
+.tabs.style-3 .nav-tabs>li>.nav-link,
+aside .widget-form .widget-title{color:var(--gray_color_t4)}
+
+.nav-tabs>li>.nav-link,
+.tabs.style-2 .nav-tabs>li>.nav-link:focus,
+[class*="section_divider"]{background-color:var(--gray_color_t4)}
+
+.share_bottom_page,.modal .modal-body img,.image-box.bordered::after{border-color:var(--gray_color_t4)}
+.about-me .social-links,
+.logos-list,
+.modal .modal-footer,
+.widget-calendar table td,
+.widget-calendar table th{border-top-color:var(--gray_color_t4)}
+.about-me .social-links a,
+.logos-list li::after,
+.widget-calendar table td:last-child,
+.widget-calendar table th:last-child{border-right-color:var(--gray_color_t4)}
+.logos-list,
+.subtopWrap::after,
+.tabs.style-3 .nav-tabs,
+.tabs.style-4 .nav-tabs>li>.nav-link::after,
+.widget-archives ul li,
+.widget-calendar table tr:last-child td,
+.widget-categories ul li{border-bottom-color:var(--gray_color_t4)}
+.widget-calendar table th,
+.widget-calendar table td{border-left-color:var(--gray_color_t4)}
+
+/**=== SHADES OF GRAY (tint 5) ===**/
+.tp-video-button,
+.blog-article-details blockquote::before{color:var(--gray_color_t5)}
+
+.alert.alert-info,
+.contact-form-container,
+.last-half,
+.logos-list li:hover,
+.owl-page,
+.pagination li.next a,
+.pagination li.prev a,
+.panel-title a::before,
+.price-plan-list>li:nth-child(even) .btn::after,
+.price-plan-list>li:nth-child(even),
+.progress,
+.service-box.style-1::before,
+.share_bottom_page,
+.widget-search #s,
+.widget-tags a,
+.widget>h6,
+.widget-archives ul li:hover,
+.widget-categories ul li:hover,
+aside .widget.widget-form .form_wrapper,
+#section-1,
+#section-11,
+#section-15,
+#section-6,
+#section-8,
+#contactModal #contact_form{background-color:var(--gray_color_t5)}
+
+.blog-article-author,
+.portfolio-item:hover .portfolio-item-thumbnail+.portfolio-item-description,
+.price-plan,
+.timeline .period,
+.widget-search #s,
+h1.feedHeading,
+#page-content.topic .subtop_container{border-color:var(--gray_color_t5)}
+.hr,
+.section_buttons,
+.tabs.style-1 .nav-tabs>li>.nav-link,
+.tabs.style-1 .nav-tabs>li>.nav-link:focus,
+.tabs.style-1 .nav-tabs>li>.nav-link:hover,
+section.group,
+section.group:first-of-type{border-top-color:var(--gray_color_t5)}
+.panel-title a,
+.panel-title a:focus{border-bottom-color:var(--gray_color_t5)}
+.timeline>li::before{border-left-color:var(--gray_color_t5)}
+
+.bg-gray{background-color:var(--gray_color)!important}.bg-gray.s1{background-color:var(--gray_color_s1)!important}.bg-gray.s2{background-color:var(--gray_color_s2)!important}.bg-gray.s3{background-color:var(--gray_color_s3)!important}.bg-gray.s4{background-color:var(--gray_color_s4)!important}.bg-gray.s5{background-color:var(--gray_color_s5)!important}.bg-gray.t1{background-color:var(--gray_color_t1)!important}.bg-gray.t2{background-color:var(--gray_color_t2)!important}.bg-gray.t3{background-color:var(--gray_color_t3)!important}.bg-gray.t4{background-color:var(--gray_color_t4)!important}.bg-gray.t5{background-color:var(--gray_color_t5)!important}
+.clr-gray{color:var(--gray_color)}.clr-gray.s1{color:var(--gray_color_s1)}.clr-gray.s2{color:var(--gray_color_s2)}.clr-gray.s3{color:var(--gray_color_s3)}.clr-gray.s4{color:var(--gray_color_s4)}.clr-gray.s5{color:var(--gray_color_s5)}.clr-gray.t1{color:var(--gray_color_t1)}.clr-gray.t2{color:var(--gray_color_t2)}.clr-gray.t3{color:var(--gray_color_t3)}.clr-gray.t4{color:var(--gray_color_t4)}.clr-gray.t5{color:var(--gray_color_t5)}
+
+/**=== COLOR WHITE ===**/
+.btn-primary,.btn-primary:hover,.btn-primary:active,.btn-primary.active,.btn-secondary,.btn-secondary:hover,.btn-secondary:active,.btn-secondary.active,.btn-tertiary,.btn-tertiary:hover,.btn-tertiary:active,.btn-tertiary.active{color:#fff}
+.btn,.btn.pageIndicator,.btn.pageIndicator:active,.btn.pageIndicator:active:hover,.btn.pageIndicator:focus,.btn.pageIndicator:hover,.btn:focus,.btn:active,.btn[class^="btn"]:hover,.btn[class^="btn"]:hover::after,
+.check-list li a:hover,
+.check-list li:hover a,
+.check-list li:hover,
+.contact-form-container #contact-form input[type="submit"]:hover,
+.dark-section *,
+.first-half a,
+.first-half,
+.full-section.dark-section .check-list li a:hover,
+.full-section.dark-section .pagination li a:hover,
+.full-section.dark-section .price-plan .btn,
+.full-section.dark-section .price-plan:hover .price-plan-header h1,
+.full-section.dark-section .service-box.style-1.dark:hover,
+.full-section.dark-section .social-media a:hover,
+.full-section.dark-section .tabs.style-2 .nav-tabs>li>.nav-link:hover,
+.full-section.dark-section .widget-tags a:hover,
+.full-section.dark-section,
+.menu li.megamenu .megamenu-container a:hover,
+.modal .modal-footer button:hover,
+.modal .modal-header button.close i,
+.modal .modal-header p,
+.modal.cover .modal-footer button,
+.modal.cover button.close::after,
+.pagination li a:hover,
+.pagination li.active a,
+.pagination li.active a:hover,
+.panel-title a:hover::before,
+.panel-title a[aria-expanded="true"]::before,
+.portfolio-item-hover a,
+.portfolio-item-hover,
+.price-plan:hover .price-plan-header h1 small,
+.price-plan:hover .price-plan-header h1,
+.price-plan:hover .price-plan-header h3,
+.service-box.style-1.dark:hover .service-box-content h4 a,
+.service-box.style-1.dark:hover,
+.social-media a:hover,
+.tabs.style-2 .nav-tabs>li>.nav-link.active,
+.tabs.style-2 .nav-tabs>li>.nav-link.active:focus,
+.tabs.style-2 .nav-tabs>li>.nav-link.active:hover,
+.tabs.style-2 .nav-tabs>li>.nav-link:hover,
+.test_cta_button,
+.test_cta_button:hover,
+.test_cta_content_wrap,
+.text-box,
+.text-highlight,
+.timeline>li:hover .period,
+.widget-calendar table td#today,
+.widget-contact ul li.address::before,
+.widget-contact ul li.email::before,
+.widget-contact ul li.phone::before,
+.widget-tags a:hover,
+a.read_more:hover,
+form input[type="submit"],
+main.geocat .maha-crumbs a,
+#auth.widgetwrap div.meta span.section a,
+#auth.widgetwrap div.meta span.section a,
+#feed.widgetwrap div.meta span.author a,
+#feed.widgetwrap div.meta span.author a,
+#fof *,#fof #text *,#fof a,
+#page-content .service-box.style-1.dark:hover .service-box-content h4 a:hover,
+#page-content .widget-social .social-media a:hover,
+#page-content div.tabs .service-box.style-5 .service-box-content>a,
+#page-content div.tabs .service-box.style-5 .service-box-content>a:hover,
+#page-header *,
+#page-header .go-to-section,
+#search-form-container a.search-form-close{color:#fff}
+
+.test_cta_button,#page-header .go-to-section,#search-form #search,#search-form-container a.search-form-close,#search-form-container a.search-form-close:hover{border-color:#fff}
+.full-section.dark-section .btn-link::before{border-bottom-color:#fff}
+
+aside .widget-recent-posts .date,.modal .modal-footer button,.modal .modal-footer a.btn:hover::after,.blog-article-thumbnail .date,.full-section.dark-section .portfolio-item:hover .portfolio-item-thumbnail+.portfolio-item-description,.price-plan-list>li,.text-parallax-content,.widget-search #s:focus,input,select,textarea,#search-form #search,#search-form-container a.search-form-close:hover{background-color:#fff}
+[class*="section_divider"].wht{background-color:#fff!important}
+
+/**=== COLOR BLACK ===**/
+.modal .modal-header .modal-title,
+aside [class*="posts"] .latest-posts-slider-navigation span{color:#000}
+
+/* color: primary (blue) */
+.full-section.dark-section .nav-tabs>li>.nav-link:hover,
+.full-section.dark-section .tabs.style-3 .nav-tabs>li>.nav-link:hover,
+.full-section.dark-section .tabs.style-3 .nav-tabs>li>.nav-link.active,
+.full-section.dark-section .tabs.style-4 .nav-tabs>li>.nav-link:hover,
+.full-section.dark-section .tabs.style-4 .nav-tabs>li>.nav-link.active,
+.service-box.style-2 .service-box-content>a,
+.service-box.style-5 .service-box-content>a,
+.widget-archives ul li:hover a,
+.widget-categories ul li:hover a,
+aside #sm_widget ul li:hover .row .right>h4 a,
+dt.glossTerm a,
+#page-content .widget.widget-recent-posts .btn-link,
+#page_listings .listingTitle a:hover{color:#337ab7}
+/* color: primary:hover (blue) */
+.about-me .social-links a:hover,
+.blog-article-details>a:hover,
+.comments-likes a:hover,
+.first-half a:hover,
+.service-box.style-2:hover .service-box-content>a,
+.service-box.style-5:hover .service-box-content>a,
+#page-content .widget.widget-recent-posts .btn-link:focus,
+#page-content .widget.widget-recent-posts .btn-link:hover{color:#265a88}
+/* color: danger */
+.error,.alert,#contact-form label.error{color:#c9302c}

@@ -1,0 +1,218 @@
+/*----======================= 
+LISTING LANDING PAGE STYLES 
+=======================----*/
+
+/*----==== GLOBAL LISTING LANDING PAGE STYLES ====----*/
+main#company_prem,
+main#company_free{height:auto;margin:15px auto 70px;padding:15px 0 70px}
+.price-plan-list{border-top:none;margin:0 auto;padding:0}
+.price-plan{border:1px solid #ccc;margin:0 auto;padding:0}
+.price-plan:hover .price-plan-header::before{height:100%}
+.price-plan-header::before{background-color:#1c1d1d}
+.price-plan-header{-webkit-box-shadow:0 4px 6px rgba(168,169,173,.3);-moz-box-shadow:0 4px 6px rgba(168,169,173,.3);box-shadow:0 4px 6px rgba(168,169,173,.3);margin:0 auto;padding:30px 15px;z-index:2}
+.price-plan-header::after{display:none}
+.price-plan-header h1{font-size:22px;font-weight:700;line-height:1.2;color:#0094e0;margin:0 auto 8px;padding:0}
+.price-plan-header h3.co_slogan{font-size:16px;font-weight:500;font-style:italic;line-height:1.4;margin:0 auto 10px;padding:0}
+.price-plan-header h3.co_slogan::after{display:block;width:48%;border-bottom:2px solid #a8a9ad;margin:auto;padding-top:12px;content:''}
+.price-plan-header h3.co_location{position:relative;font-weight:300;font-style:normal;text-align:center;line-height:1.3;padding:0}
+.price-plan-header h3.co_location i{position:relative;display:inline;font-size:22px;font-weight:100;line-height:1.3;margin:0;padding-right:3px;left:0}
+figure.logo,img.co_logo{position:relative;width:100%;height:275px;margin:0 auto;padding:0}
+img.co_logo{display:block;object-fit:cover;object-position:50% 50%;z-index:1}
+figure.logo figcaption{position:absolute;width:100%;font-size:14px;font-weight:700;text-align:center;text-transform:uppercase;line-height:1.2;color:#777;top:75%;left:0;margin:0 auto;padding:0 20px;z-index:2}
+.share_this{border:1px solid #ccc;position:relative;width:100%;text-align:center;margin:5px auto 0;padding:10px 16px}
+.share_this h5{position:relative;font-size:15px;font-weight:600;line-height:1.2;margin:0 auto 10px;padding:0}
+.share_this h5 em{position:relative;display:inline;font-size:20px;font-weight:100;line-height:1.2;margin:0;padding-right:1px;top:2px;left:0}
+.addthis_inline_share_toolbox{position:relative;text-align:center;margin:0 auto;padding:0}
+iframe.co_map{width:100%;border:1px solid #ccc;margin:0 auto;padding:0}
+
+header.listing_header a.home_link,
+header.listing_header a.home_link::after,
+#company_free span.co_upgrade,
+#company_free span.co_upgrade a,
+#company_prem a.main_site{-webkit-transition:all .3s;-moz-transition:all .3s;transition:all .3s}
+
+/*----==== FREE LISTING LANDING HEADER ====----*/
+header.listing_header #logo,header.listing_header #logo img,header.listing_header a.home_link{height:74px}
+header.listing_header{height:80px;-webkit-box-shadow:0 3px 6px rgba(168,169,173,.3);-moz-box-shadow:0 3px 6px rgba(168,169,173,.3);box-shadow:0 3px 6px rgba(168,169,173,.3);margin:60px auto 10px;padding:0}
+header.listing_header #logo{margin:0;padding:0}
+header.listing_header #logo img{margin:0;padding:6px 0}
+header.listing_header a.home_link{position:relative;display:inline-block;font-size:18px;font-weight:700;text-transform:uppercase;text-decoration:none;letter-spacing:.5px;line-height:1;color:#1c1d1d;margin:0 auto;padding:30px 0 26px}
+header.listing_header a.home_link::after{position:relative;font-family:'FontAwesome';font-size:15px;top:-2px;margin-left:0;content:"\f061";opacity:0}
+header.listing_header a.home_link:hover{text-decoration:none;color:#0094e0}
+header.listing_header a.home_link:hover::after{color:#0094e0;margin-left:4px;opacity:1}
+
+/*----==== PREMIUM LISTING LANDING HEADER ====----*/
+#header.company_prem,.company_prem #header_left,.company_prem #header_right{height:120px}
+#header.company_prem #logo{margin:18px auto}
+#header.company_prem #logo img{height:75px}
+#header.company_prem ul.menu{height:22px;margin:48px auto}
+#header.company_prem ul.menu > li > a{font-size:14px;font-weight:500;line-height:1.2;padding:0 10px}
+
+/*----==== FREE LISTING LANDING PAGE STYLES ====----*/
+#company_free .price-plan-header h3.co_location{font-size:16px;margin:0 auto}
+#company_free .price-plan-header h3.co_location i{top:1px}
+#company_free span.co_upgrade{display:block;font-size:18px;font-weight:600;font-style:italic;text-align:center;line-height:1.2;color:#fff;background-color:#0094e0;margin:4px auto 0;padding:6px 12px 8px}
+#company_free span.co_upgrade em:first-of-type,
+#company_free span.co_upgrade em:last-of-type{font-weight:700}
+#company_free span.co_upgrade a{line-height:1.2;color:#fff}
+#company_free span.co_upgrade i{position:relative;display:inline;font-size:18px;font-weight:100;line-height:1.2;margin:0;padding-left:2px;top:0}
+#company_free span.co_upgrade:hover{color:#0094e0;background-color:transparent}
+#company_free span.co_upgrade:hover a{color:#e1213e;text-decoration:none}
+#company_free #co_info{height:592px;overflow:hidden}
+#company_free #co_map,#company_free iframe.co_map{height:551px}
+
+/*----==== PREMIUM LISTING LANDING PAGE STYLES ====----*/
+#company_prem .price-plan-header h5.co_phone{margin:0 auto 8px;padding:0}
+#company_prem .price-plan-header h5.co_phone a{font-size:18px;font-weight:500;line-height:1.2;color:#e1213e;}
+#company_prem .price-plan-header h5.co_phone a:hover,
+#company_prem a.main_site:hover{color:#fff}
+#company_prem .price-plan-header h5.co_phone a i{position:relative;display:inline;font-size:18px;font-weight:100;line-height:1.1;margin:0;padding-right:4px;top:1px}
+#company_prem .price-plan-header h3.co_location{font-size:15px;margin:0 auto 12px}
+#company_prem .price-plan-header h3.co_location i{top:3px}
+#company_prem a.main_site{font-size:14px;font-weight:500;font-style:normal;margin:0 auto}
+#company_prem a.main_site i{font-size:15px;font-weight:600}
+#company_prem a.main_site,
+#company_prem span.micro_site,
+#company_prem span.co_copy{display:block;text-align:center;line-height:1.1}
+#company_prem span.micro_site{font-size:13px;font-weight:600;font-style:italic;margin:5px auto 0}
+#company_prem span.co_copy{font-size:12px;font-weight:600;font-style:normal;color:#999;margin:8px auto 0}
+#company_prem span.co_copy::after{display:block;width:100%;border-bottom:1px solid #a8a9ad;margin:auto;padding-top:2px;content:''}
+#company_prem a.main_site i,
+#company_prem span.micro_site i,
+#company_prem span.co_copy i{position:relative;display:inline;line-height:1.1;margin:0;padding-right:1px;top:1px}
+#company_prem span.micro_site i{font-size:16px;font-weight:100}
+#company_prem span.co_copy i{font-size:14px;font-weight:100}
+#company_prem #co_info,#company_prem #co_map,#company_prem iframe.co_map{height:670px;max-height:670px;overflow:hidden}
+
+/*----==== **RESPONSIVE** LISTING LANDING PAGE STYLES ====----*/
+@media (max-width: 1199px) and (min-width: 992px) {
+/** global **/
+.price-plan-header{padding:30px 10px}
+.price-plan-header h1{font-size:19px}
+.price-plan-header h3.co_slogan{font-size:15px}
+figure.logo,img.co_logo{height:250px}
+/** free listing **/
+header.listing_header{margin:50px auto 15px}
+#company_free #co_info{height:560px}
+#company_free #co_map,#company_free iframe.co_map{height:486px}
+#company_free span.co_upgrade em:first-of-type{display:block;font-size:20px;margin-bottom:-15px}
+/** prem listing **/
+#company_prem span.co_copy{margin:6px auto 0}
+#company_prem #co_info,#company_prem #co_map,#company_prem iframe.co_map{height:635px;max-height:635px}
+}
+
+@media (max-width: 991px) {
+/** global **/
+main#company_prem,
+main#company_free{margin:15px auto 40px;padding:15px 0 40px}
+#co_info{height:auto}
+img.co_logo{object-position:50% 15%}
+#footer-bottom .widget img{display:block;height:65px;margin:auto}
+#footer-bottom .widget-pages ul{text-align:center}
+/** free listing **/
+#company_free span.co_upgrade em:first-of-type{display:block}
+/** prem listing **/
+#company_prem span.micro_site,#company_prem span.micro_site i,
+#company_prem span.co_copy,#company_prem span.co_copy i{display:none}
+}
+
+@media (max-width: 991px) and (min-width: 768px) {
+/** global **/
+.price-plan-header h1{font-size:23px}
+figure.logo,img.co_logo{height:375px}
+figure.logo figcaption{font-size:18px;top:80%}
+#co_map,iframe.co_map{height:465px}
+#co_map{margin:0 8%}
+/** free listing **/
+header.listing_header{margin:40px auto 15px;padding:0 8%}
+#company_free span.co_upgrade{font-size:18px;margin:20px 8% 40px}
+#company_free #co_info{max-height:695px;margin:0 8% 0}
+/** prem listing **/
+#company_prem #co_info{max-height:775px;margin:0 8% 40px}
+}
+
+@media (max-width: 991px) and (min-width: 560px) {
+/** free listing **/
+#company_free span.co_upgrade{padding:6px 12px 8px}
+#company_free span.co_upgrade em:first-of-type{font-size:20px;margin-bottom:-15px}
+}
+@media (max-width: 767px) {
+/** prem listing **/
+#company_prem .price-plan-header h5.co_phone a i{font-size:22px;padding-right:5px}
+}
+@media (max-width: 767px) and (min-width: 640px) {
+/** global **/
+figure.logo,img.co_logo{height:375px}
+figure.logo figcaption{font-size:17px;top:80%}
+#co_map,iframe.co_map{height:465px}
+#co_map{margin:0 6%}
+/** free listing **/
+header.listing_header{margin:30px auto 15px;padding:0 8%}
+#company_free span.co_upgrade{font-size:18px;margin:20px 6% 40px}
+#company_free #co_info{max-height:695px;margin:0 6% 0}
+/** prem listing **/
+#company_prem #co_info{max-height:775px;margin:0 6% 40px}
+}
+
+@media (max-width: 639px) and (min-width: 560px) {
+/** global **/
+figure.logo,img.co_logo{height:345px}
+figure.logo figcaption{font-size:17px;top:76%}
+#co_map,iframe.co_map{height:440px}
+#co_map{margin:0 4%}
+/** free listing **/
+header.listing_header{margin:20px auto 15px;padding:0 6%}
+#company_free span.co_upgrade{font-size:17px;margin:20px 4% 40px}
+#company_free #co_info{max-height:665px;margin:0 4% 0}
+/** prem listing **/
+#company_prem #co_info{max-height:745px;margin:0 4% 40px}
+}
+
+@media (max-width: 559px) {
+/** free listing **/
+#company_free span.co_upgrade em:last-of-type{display:block;text-transform:capitalize;margin:2px auto 0}
+}
+
+@media (max-width: 559px) and (min-width: 480px) {
+/** global **/
+.price-plan-header h1{font-size:21px}
+.price-plan-header h3.co_slogan,
+.price-plan-header h3.co_location{font-size:15px}
+.price-plan-header h3.co_location i{font-size:20px}
+figure.logo,img.co_logo{height:300px}
+figure.logo figcaption{font-size:16px;top:76%}
+#co_map,iframe.co_map{height:400px}
+#co_map{margin:0 4%}
+/** free listing **/
+header.listing_header{margin:20px auto 15px;padding:0 6%}
+header.listing_header #logo img{padding:10px 0}
+header.listing_header a.home_link{font-size:16px;padding:30px 0 28px}
+#company_free span.co_upgrade{font-size:17px;margin:20px 4% 40px;padding:8px 12px 10px}
+#company_free span.co_upgrade em:first-of-type{font-size:20px;margin-bottom:-10px}
+#company_free #co_info{max-height:612px;margin:0 4% 0}
+/** prem listing **/
+#company_prem #co_info{max-height:695px;margin:0 4% 40px}
+}
+
+@media (max-width: 479px) {
+/** global **/
+.price-plan-header h1{font-size:18px}
+.price-plan-header h3.co_location i{font-size:20px}
+.price-plan-header h3.co_slogan{font-size:14px}
+.price-plan-header h3.co_location{font-size:13px}
+figure.logo,img.co_logo{height:250px}
+figure.logo figcaption{font-size:14px;top:80%}
+#co_map,iframe.co_map{height:350px}
+#co_map{margin:0 auto}
+#footer-bottom .widget img{height:60px}
+/** free listing **/
+header.listing_header{margin:20px auto;padding:0}
+header.listing_header #logo img{padding:12px 0}
+header.listing_header a.home_link{font-size:15px;padding:30px 0}
+#company_free span.co_upgrade{font-size:16px;margin:20px auto 40px;padding:10px 12px 12px}
+#company_free span.co_upgrade em:first-of-type{font-size:18px;margin-bottom:-10px}
+#company_free span.co_upgrade i{font-size:20px;top:2px}
+#company_free #co_info{max-height:570px;margin:0 auto 0}
+/** prem listing **/
+#company_prem #co_info{max-height:650px;margin:0 auto 25px}
+}

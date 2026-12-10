@@ -1,0 +1,15 @@
+/**/
+/* defaults */
+/**/
+.sky-tabs > label:hover span span {
+	background: #2a70e8;
+	border-radius: 4px;
+}
+.sky-tabs > input:checked + label span span {
+	background-image: linear-gradient(to bottom, #1587c4 0%, #1579ba 50%, #0e72b5 51%, #036bb3 100%);
+	border-radius: 4px;
+}
+.sky-tabs > .active span span {
+	background: #2a70e8 !important;
+	border-radius: 4px;	
+}

@@ -1,0 +1,179 @@
+@charset "utf-8";
+/* CSS Document */
+
+body {
+	background-color: #fff;
+	margin:0px;
+	padding:0px;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:14px;
+	color:#444;
+}
+.headerwrap{
+	background-image:url(http://www.zyndio.com/img/search/headerbg.png);
+	width:100%;
+	background-repeat:repeat-x;
+	height:135px;
+	}
+#headercontent{
+	width:1084px;
+	margin:0 auto;
+	height:135px;
+	}
+#logo{
+	float:left;
+	}
+.toplinks{
+	color:white;
+	font-size:12px;
+	float:right;
+	padding-top:13px;
+	height:20px;
+	}
+.toplinks a:link,a:visited{
+	color:white;
+	text-decoration:none;
+	margin:0px 15px;
+	}
+.toplinks a:hover{
+	color:#b8e2ff;
+	}
+#headernav{
+	float:right;
+	margin-top:16px;
+	height:40px;
+	width:780px;
+	text-align:center;
+	}
+#searchbox{
+	float:right;
+	width:700px;
+	height:46px;
+	vertical-align:middle;
+	}
+.search-input{
+	margin-top:8px;
+	border-top:solid 1px #BBBBBB;
+	border-right:solid 1px #FFFFFF;
+	border-bottom:solid 1px #FFFFFF;
+	border-left:solid 1px #BBBBBB;
+	background-image:url(http://www.zyndio.com/img/search/textbg.png);
+	background-repeat:repeat-x;
+	color:#4d4d4d;
+	height:24px;
+	width:300px;
+	}
+.headerlink{
+	color:white;
+	text-decoration:none;
+	margin:0 35px;
+	font-size:16px;
+	}
+.headerlink:hover{
+	color:#b8e2ff;
+	}
+#topshadow{
+	width:1084px;
+	margin:0 auto;
+	height:14px;
+	background-image:url(http://www.zyndio.com/img/search/topshadow.png);
+	background-repeat:no-repeat;
+	background-position:center;
+	}
+#contentwrap{
+	width:1084px;
+	margin:0 auto;
+	}
+#content{
+	width:1084px;
+	background-image:url(http://www.zyndio.com/img/search/backgroundimg.jpg);
+	background-repeat:no-repeat;
+	}
+.headline{
+	color:#2b2b2b;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:33px;
+	font-weight:normal;
+	}
+.headlinewrap{
+	margin:0px 25px;
+	}
+.table-content-wrap{
+	padding: 25px 0px;
+	}
+.table-content-padding{
+	padding:0px 25px;
+	}
+.tab{
+	color:#666666;
+	font-size:16px;
+	padding:15px 35px 0px 35px;
+	height:38px;
+	text-decoration:none;
+	}
+.active-tab{
+	color:#4191c9;
+	font-size:16px;
+	padding:15px 35px 0px 35px;
+	background-image:url(http://www.zyndio.com/img/search/activetabbg.jpg);
+	background-repeat:repeat-x;
+	height:38px;
+	text-decoration:none;
+	}
+#bluebanner{ /* max at 1,000px height */
+	padding:0px 0px 15px 0px;
+	background-image:url(http://www.zyndio.com/img/search/bluesectionbg.jpg);
+	background-repeat:repeat-x;
+	}
+#bluecontent{
+	width:1084px;
+	margin:0 auto;
+	color:white;
+	font-size:24px;
+	}
+#rightpopular{
+	padding-left:10px;
+	}
+.rightboxhead{
+	width:247px; 
+	height:37px; 
+	background-image:url(http://www.zyndio.com/img/search/rightboxhead.png);
+	background-repeat:no-repeat; 
+	color:white; 
+	font-size:22px; 
+	padding:13px 15px 0px 15px;
+	}
+.rightboxbody{
+	background-image:url(http://www.zyndio.com/img/search/rightboxbody.png);
+	background-repeat:repeat-y; 
+	width:277px;
+	}
+.populartab{
+	background-image:url(http://www.zyndio.com/img/search/arrowbg.png);
+	background-repeat:no-repeat;
+	height:45px; 
+	color:#6e6e6e; 
+	padding:5px 15px 0px 50px; 
+	font-size:12px;
+	text-decoration:none;
+	}
+.populartabtitle{
+	font-size:22px; 
+	color:#444;
+	text-decoration:none;
+	}
+.rightboxfooter{
+	width:277px; 
+	height:42px; 
+	background-image:url(http://www.zyndio.com/img/search/footerbottom.png);
+	background-repeat:no-repeat;
+	}
+	
+	.meta-author .author-links {
+    margin: 0;
+    padding: 0;
+}
+
+.tel {
+	font-size: 22px;
+}

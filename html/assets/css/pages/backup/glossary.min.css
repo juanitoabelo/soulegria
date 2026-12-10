@@ -1,0 +1,57 @@
+/*\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\
+  GLOSSARY PAGE CSS FOR CANOPY
+/////////////////////////////////////*/
+#page-header.glossary{margin-bottom:4rem}
+#glossaryWord .post-container .post,
+#glossary .post-container .post{border-bottom:0;margin-bottom:2rem;padding-bottom:3rem}
+#glossaryWord header,
+#glossary header{margin:1rem auto 1.5rem}
+h1.gloss{font-size:2.6rem;font-weight:600}
+.glossMenu{display:block;position:relative;margin:2rem auto 4rem;padding:0}
+.glossMenu .row{margin-left:0;margin-right:0}
+.glossMenu #column_1{width:auto;position:relative;text-align:center;margin:0 auto 1rem;padding:0}
+.glossMenu #column_2{width:auto;position:relative;text-align:center;margin:0 auto 1rem;padding:0}
+.glossMenu .btn{font-size:1.5rem;font-weight:600;line-height:1;letter-spacing:-.1rem;padding:.8rem 1.2rem}
+.glossMenu .btn+.btn{margin-left:.1rem}
+.glossMenu #column_1 .btn:last-child{margin-right:.1rem}
+dl.glossList{margin:3.5rem auto;padding-bottom:1.5rem;border-bottom:1px solid #ddd}
+dt.glossTerm{font-size:2.2rem;font-weight:600;letter-spacing:.2px;margin:0 auto 1.2rem}
+dt.glossTerm a:hover{color:#333}
+dd.glossDef div,dd.glossDef p,dd.glossDef h2,dd.glossDef h3,dd.glossDef h4,dd.glossDef hr,dd.glossDef img,dd.glossDef span,dd.glossDef a,dd.glossDef strong,dd.glossDef em,dd.glossDef i,dd.glossDef button{font-size:inherit;font-weight:inherit;text-decoration:inherit;letter-spacing:inherit;color:inherit;margin:inherit;padding:inherit}
+dd.glossDef div,dd.glossDef p,dd.glossDef h2,dd.glossDef h3,dd.glossDef h4,dd.glossDef hr,dd.glossDef img{display:block}
+dd.glossDef strong{font-weight:600}
+dd.glossDef em{font-style:italic}
+dd.glossDef ul,dd.glossDef ol{margin:3rem auto}
+dd.glossDef ul{list-style:inside disc;padding:0}
+dd.glossDef ol{list-style:inside decimal;padding:0}
+dd.glossDef ol li ul{list-style:inside circle;margin:0;padding:0 0 0 1.5rem}
+dd.glossDef ol li ol{list-style:inside lower-alpha;margin:0;padding:0 0 0 1.8rem}
+dd.glossDef ul li ul{list-style:inside circle;margin:0;padding:0 0 0 2rem}
+dd.glossDef ul li ol{list-style:inside decimal;margin:0;padding:0 0 0 2rem}
+dd.glossDef ul li,dd.glossDef ol li{display:list-item;font-size:1.6rem;font-weight:400;line-height:1.6;color:rgba(105,105,105,0.85);margin:0;padding:0 0 1rem}
+dd.glossDef ul li ul li,dd.glossDef ul li ol li,dd.glossDef ol li ol li,dd.glossDef ol li ul li{display:list-item;font-size:15.5px;font-weight:400;line-height:1.8;color:rgba(105,105,105,0.7);margin:0;padding:0}
+
+@media (max-width:479.98px) {
+  #glossaryWord header,
+  #glossary header{margin:1.4rem auto 2.4rem}
+  h1.gloss{font-size:2.2rem;font-weight:500;text-align:center}
+  .glossMenu a[href*="Glossary"]{padding:.8rem}
+  dt.glossTerm{font-size:2rem;font-weight:500}
+}
+@media (max-width:575.98px) and (min-width:480px) {
+  h1.gloss{font-size:2.2rem;font-weight:500;text-align:center}
+  .glossMenu a[href*="Glossary"]{padding:.8rem 11.5px}
+  dt.glossTerm{font-size:2rem;font-weight:500}
+}
+@media (max-width:767.98px) and (min-width:576px) {
+  .glossMenu a[href*="Glossary"]{padding:.8rem 1.4rem}
+}
+@media (max-width:991.98px) and (min-width:768px) {
+  .glossMenu a[href*="Glossary"]{padding:.8rem 1.6rem}
+}
+@media (max-width:1199.98px) and (min-width:992px) {
+  .glossMenu a[href*="Glossary"]{padding:.8rem .95rem}
+}
+@media (max-width:1199.98px) {
+  .glossMenu #column_1,.glossMenu #column_2{float:none}
+}

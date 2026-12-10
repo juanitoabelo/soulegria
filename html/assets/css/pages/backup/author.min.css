@@ -1,0 +1,55 @@
+/*\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\
+  AUTHOR PAGE CSS FOR CANOPY
+///////////////////////////////////*/
+#page-header.author h1::after{display:none}
+#page-content.author>.container{padding-right:0;padding-left:0}
+.author .author_details,
+.author .author_bio{padding-right:1.5rem;padding-left:1.5rem}
+.author aside{padding-right:3rem;padding-left:3rem}
+.author .img_object_fit_author_page_img{width:100%;height:auto;max-height:350px;margin:0 auto}
+.author .author_details .post-title{font-size:2.4rem;font-weight:600;margin:0 auto 2.5rem}
+.author .author_details .social_wrap{position:relative;margin-bottom:.8rem}
+.author .author_details .social_wrap:last-of-type{margin-bottom:3rem}
+.author .author_details .social_wrap a>i,
+.author .author_details .social_wrap a>span{display:block;position:relative;float:left}
+.author .author_details .social_wrap a>i{width:32px;font-size:2.2rem}
+.author .author_details .social_wrap a>span{font-size:1.8rem;-webkit-transition:all .3s;-moz-transition:all .3s;transition:all .3s}
+.author .author_details .social_wrap a:hover>span{color:#ef2000}
+.author .author_details a.btn-primary{width:100%;font-size:1.6rem;text-align:center;padding:2rem 1rem;margin:0 auto 1rem}
+.author .author_details a.btn-primary i{position:relative;font-size:1.6rem;top:.1rem;padding-left:.5rem}
+
+@media (min-width:768px) {
+	#page-header{margin-bottom:6rem}
+	.author .blog-article-thumbnail{margin:.3rem auto 0}
+	.author .img_object_fit_author_page_img,
+	.author .author_details{max-height:unset}
+	.author .author_details,
+	.author .author_bio{padding-right:0;padding-left:0}
+	.author .author_details .post-title{text-align:center}
+	.author .author_details .social_wrap a>i,
+	.author .author_details .social_wrap a>span{width:fit-content;float:none;margin:0 auto .4rem}
+	.author .author_details .social_wrap a>i{font-size:2.4rem}
+	.author .author_details .social_wrap a>span{font-size:1.6rem}
+	.author .author_details a.btn-primary{padding:1.5rem 1rem;margin:0 1.5rem}
+	.author aside{padding-right:1.5rem;padding-left:1.5rem}
+}
+@media (min-width:768px) and (max-width:991.98px) {
+	.author .img_object_fit_author_page_img,
+	.author .author_details{height:265px}
+	.author .author_details .social_wrap:last-of-type{margin-bottom:2rem}
+}
+@media (min-width:992px) {
+	#page-content.author>.container{padding-right:1.5rem;padding-left:1.5rem}
+}
+@media (min-width:992px) and (max-width:1199.98px) {
+	.author .img_object_fit_author_page_img,
+	.author .author_details{height:280px}
+	.author .author_details .social_wrap:last-of-type{margin-bottom:2rem}
+}
+@media (min-width:1200px) {
+	.author .img_object_fit_author_page_img,
+	.author .author_details{height:290px}
+	.author .author_details .post-title{margin:0 auto 3rem}
+	.author .author_details .social_wrap{margin-bottom:2rem}
+	.author .author_details .social_wrap:last-of-type{margin-bottom:2.4rem}
+}

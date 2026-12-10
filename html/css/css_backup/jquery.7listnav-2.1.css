@@ -1,0 +1,53 @@
+/* 
+	STYLE SHEET FOR IHWY JQUERY LISTNAV PLUGIN V 2.0, 3/2/2009
+	
+	For more information, visit http://www.ihwy.com/Labs/jquery-listnav-plugin.aspx
+*/
+
+
+/* default styling example
+----------------------------------------------------------------- */
+
+.listNav { margin:0 0 10px; }
+
+.ln-letters { overflow:hidden; }
+.ln-letters a { font-size:0.9em; display:block; float:left; padding:2px 6px; border:1px solid silver; border-right:none; text-decoration:none; }
+.ln-letters a.ln-last { border-right:1px solid silver; }
+.ln-letters a:hover,
+.ln-letters a.ln-selected { background-color:#eaeaea; }
+.ln-letters a.ln-disabled { color:#ccc; }
+.ln-letter-count { text-align:center; font-size:0.8em; line-height:1; margin-bottom:3px; color:#336699; }
+
+
+/* demo-specific
+----------------------------------------------------------------- */
+
+#stateList-nav .ln-letters a { border:none; border-top:2px solid lightblue; color:#3670a1; }
+#stateList-nav .ln-letters a.ln-last { border-right:none; }
+#stateList-nav .ln-letters a:hover,
+#stateList-nav .ln-letters a.ln-selected { border-top:2px solid #3670a1; background-color:lightblue; color:White !important; }
+#stateList-nav .ln-letters a.ln-disabled { color:lightblue; }
+#stateList-nav .ln-letters a.ln-disabled:hover { color:white; }
+#stateList-nav .ln-letter-count { color:#3670a1; }
+
+#stateList li { color:lightblue; }
+#stateList li a { color:#3670a1; text-decoration:none; }
+#stateList li a:hover { text-decoration:underline; }
+
+#cityList-nav .ln-letters a { border:none; border-top:2px solid lightblue; color:#3670a1; }
+#cityList-nav .ln-letters a.ln-last { border-right:none; }
+#cityList-nav .ln-letters a:hover,
+#cityList-nav .ln-letters a.ln-selected { border-top:2px solid #3670a1; background-color:lightblue; color:White !important; }
+#cityList-nav .ln-letters a.ln-disabled { color:lightblue; }
+#cityList-nav .ln-letters a.ln-disabled:hover { color:white; }
+#cityList-nav .ln-letter-count { color:#3670a1; }
+
+#cityList li { color:lightblue; }
+#cityList li a { color:#3670a1; text-decoration:none; }
+#cityList li a:hover { text-decoration:underline; }
+
+#demo4 #listWrapper { width:650px }
+#demoFour li { float:left; }
+#demoFour a { display:block; text-align:center; width:85px; border:1px solid silver; padding:10px; margin:0 10px 10px 0; text-decoration:none }
+#demoFour a:hover { background-color:#eee }
+

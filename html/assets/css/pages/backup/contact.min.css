@@ -1,0 +1,40 @@
+/*\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\
+  CONTACT PAGE CSS FOR CANOPY
+/////////////////////////////////////*/
+#header-top,
+#footer{display:none}
+header~#mobile-menu{top:var(--header_bot_height)}
+
+#page-content.contact{min-height:592px}
+.contact .title h4{font-size:2.4rem;text-transform:uppercase}
+.contact .form_wrapper,
+.contact .form_wrapper input,
+.contact .form_wrapper textarea{border:1px solid var(--gray_color_t3);border-radius:0.3rem}
+.contact .form_wrapper{background-color:var(--gray_color_t5);padding:2rem}
+.contact .form_wrapper input{height:34px}
+.contact .form_wrapper input:focus,
+.contact .form_wrapper textarea:focus{border-color:var(--ter_color)}
+.contact .form_wrapper .g-recaptcha{margin:0 auto 2rem}
+.contact .form_wrapper button{font-size:1.5rem;font-weight:600;border-radius:0.3rem;padding:0.8rem 2.4rem;margin:0 auto}
+.contact .form_wrapper button:focus::before{position:absolute;border:1px solid #fff;top:0;left:0;right:0;bottom:0;margin:0.2rem;content:""}
+
+.contact aside .widget-contact ul li{font-size:1.8rem;font-weight:600}
+.contact aside .widget-contact ul li::before{display:none}
+.contact aside .widget-contact ul li a{font-size:1.6rem;font-weight:400;color:var(--ter_color);margin:0.8rem auto 0}
+.contact aside .widget-contact ul li a:hover{color:var(--ter_color_s3)}
+.contact aside .widget-contact ul li a:focus{text-decoration:underline;color:var(--ter_color_s3)}
+.contact aside .widget-social .social-media{margin-bottom:0}
+.contact aside .widget-social .social-media a:focus{background-color:var(--gray_color_t4)}
+
+#map{border-top:1px solid var(--gray_color_t3)}
+#map .google_map iframe{height:250px}
+
+@media (min-width:992px) {
+	.contact aside{margin-top:7.6rem}
+}
+@media (min-width:992px) and (max-width:1199.98px) {
+	#map .google_map iframe{height:300px}
+}
+@media (min-width:1200px) {
+	#map .google_map iframe{height:360px}
+}

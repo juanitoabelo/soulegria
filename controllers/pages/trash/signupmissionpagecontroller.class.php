@@ -1,0 +1,48 @@
+<?php
+
+class SignupMissionPageController extends YunkPageController 
+{
+	
+	/* Page specific code */
+	public function makePage() {
+		
+		$this->arguments['title_append'] = 'Therapy Insider Signup Our Mission';
+		
+		$meta_desc = 'Signup, Our Mission';
+		
+		$this->arguments['meta_desc'] = $meta_desc;
+		$this->arguments['meta_key'] = 'signup';
+		
+		// set template
+		$this->template = 'bodysignupmission.tpl';
+		
+		
+	}	
+	
+	public function makeJS() {
+		
+		// time based hash to protect against caching
+		$tempHash = time();
+
+		// here we set any javascript specific to this page - this javascript interacts with our ajax components
+		$headJS = "
+					$(window).load(function() { 
+						jQuery.fx.off = true;
+					});
+					
+					";
+		
+		// pack the javascript 
+		$packer = Yunk::getObject('JavaScriptPacker',array($headJS, 62, true, false));
+		
+		$packed = $packer->pack();
+		
+		$headJS = $packed;
+		
+		$this->arguments['headJS'] = $headJS;
+		
+	}
+
+}
+
+?>

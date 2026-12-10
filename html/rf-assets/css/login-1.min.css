@@ -1,0 +1,18 @@
+
+/*** LOGIN PAGE CSS STYLES ***/
+body{display:table;height:100%;min-height:600px;position:absolute;width:100%}
+.login{display:table-cell;vertical-align:middle}
+.login-body{max-width:360px;margin:0 auto;padding:15px;-webkit-animation-duration:1s;-o-animation-duration:1s;animation-duration:1s;-webkit-animation-fill-mode:both;-o-animation-fill-mode:both;animation-fill-mode:both;-webkit-animation-name:fadeInUp;-o-animation-name:fadeInUp;animation-name:fadeInUp;-webkit-box-shadow:0 4px 10px 2px rgba(204,204,204,0.5),0 6px 10px 0px rgba(204,204,204,0.5);-moz-box-shadow:0 4px 10px 2px rgba(204,204,204,0.5),0 6px 10px 0px rgba(204,204,204,0.5);box-shadow:0 4px 10px 2px rgba(204,204,204,0.5),0 6px 10px 0px rgba(204,204,204,0.5)}
+.login-wrapper{border:1px solid rgba(204,204,204,.75);padding:20px}
+.login-brand{display:block;margin:0 auto;width:140px}
+.login-heading{font-size:28px;font-weight:500;text-align:center;margin:20px auto}
+.login-form .form-group:last-of-type{margin-bottom:0}
+.login-form button{position:relative;font-size:14px;font-weight:500;text-transform:uppercase;letter-spacing:.5px;background-color:#428bca!important;-webkit-transition:all .3s;-moz-transition:all .3s;transition:all .3s}
+.login-form button::after{position:relative;font-family:'FontAwesome';top:-1px;margin-left:-10px;-webkit-transition:all .3s;-moz-transition:all .3s;transition:all .3s;content:"\f090";opacity:0}
+.login-form button:hover{text-decoration:none;background-color:#5cb85c!important}
+.login-form button:hover::after{margin-left:5px;opacity:1}
+.login-footer{position:absolute;width:100%;height:34px;font-size:12px;text-align:center;background-color:#777;bottom:0}
+.login-footer .list-inline{margin:8px auto}
+.login-footer,a.link-muted{color:#ddd}
+a.link-muted:hover{color:#fff}
+.list-inline{text-align:center}

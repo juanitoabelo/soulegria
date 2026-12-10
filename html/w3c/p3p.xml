@@ -1,0 +1,10 @@
+<META xmlns="http://www.w3.org/2001/09/P3Pv1">
+<POLICY-REFERENCES>
+  <EXPIRY max-age="172800"/>
+  <POLICY-REF about="/w3c/Policy.p3p#Policy">
+    <INCLUDE>/*</INCLUDE>
+    <COOKIE-INCLUDE name="*" value="*" domain="*" path="*"/>
+  </POLICY-REF>
+</POLICY-REFERENCES>
+</META>
+

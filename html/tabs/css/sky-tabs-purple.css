@@ -1,0 +1,12 @@
+/**/
+/* defaults */
+/**/
+.sky-tabs > label:hover span span {
+	background: #A6477C;
+}
+.sky-tabs > input:checked + label span span {
+	background: #A6477C;
+}
+.sky-tabs > .active span span {
+	background: #A6477C !important;	
+}

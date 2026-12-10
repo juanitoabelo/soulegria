@@ -1,0 +1,52 @@
+/**
+ * @license
+ * MyFonts Webfont Build ID 3195619, 2016-03-31T17:54:51-0400
+ * 
+ * The fonts listed in this notice are subject to the End User License
+ * Agreement(s) entered into by the website owner. All other parties are 
+ * explicitly restricted from using the Licensed Webfonts(s).
+ * 
+ * You may obtain a valid license at the URLs below.
+ * 
+ * Webfont: URWGeometric-Thin by URW++
+ * URL: http://www.myfonts.com/fonts/urw/geometric/thin/
+ * 
+ * Webfont: URWGeometric-RegularOblique by URW++
+ * URL: http://www.myfonts.com/fonts/urw/geometric/regular-oblique/
+ * 
+ * Webfont: URWGeometric-Regular by URW++
+ * URL: http://www.myfonts.com/fonts/urw/geometric/regular/
+ * 
+ * Webfont: URWGeometric-Medium by URW++
+ * URL: http://www.myfonts.com/fonts/urw/geometric/medium/
+ * 
+ * Webfont: URWGeometric-Light by URW++
+ * URL: http://www.myfonts.com/fonts/urw/geometric/light/
+ * 
+ * 
+ * License: http://www.myfonts.com/viewlicense?type=web&buildid=3195619
+ * Licensed pageviews: 200,000
+ * Webfonts copyright: (URW)++,Copyright 2015 by (URW)++ Design &amp; Development
+ * 
+ * © 2016 MyFonts Inc
+*/
+
+
+/* @import must be at top of file, otherwise CSS will not work */
+@import url("//hello.myfonts.net/count/30c2e3");
+
+  
+@font-face {font-family: 'URWGeometric-Thin';src: url('/webfonts/30C2E3_0_0.eot');src: url('/webfonts/30C2E3_0_0.eot?#iefix') format('embedded-opentype'),url('/webfonts/30C2E3_0_0.woff2') format('woff2'),url('/webfonts/30C2E3_0_0.woff') format('woff'),url('/webfonts/30C2E3_0_0.ttf') format('truetype');}
+ 
+  
+@font-face {font-family: 'URWGeometric-RegularOblique';src: url('/webfonts/30C2E3_1_0.eot');src: url('/webfonts/30C2E3_1_0.eot?#iefix') format('embedded-opentype'),url('/webfonts/30C2E3_1_0.woff2') format('woff2'),url('/webfonts/30C2E3_1_0.woff') format('woff'),url('/webfonts/30C2E3_1_0.ttf') format('truetype');}
+ 
+  
+@font-face {font-family: 'URWGeometric-Regular';src: url('/webfonts/30C2E3_2_0.eot');src: url('/webfonts/30C2E3_2_0.eot?#iefix') format('embedded-opentype'),url('/webfonts/30C2E3_2_0.woff2') format('woff2'),url('/webfonts/30C2E3_2_0.woff') format('woff'),url('/webfonts/30C2E3_2_0.ttf') format('truetype');}
+ 
+  
+@font-face {font-family: 'URWGeometric-Medium';src: url('/webfonts/30C2E3_3_0.eot');src: url('/webfonts/30C2E3_3_0.eot?#iefix') format('embedded-opentype'),url('/webfonts/30C2E3_3_0.woff2') format('woff2'),url('/webfonts/30C2E3_3_0.woff') format('woff'),url('/webfonts/30C2E3_3_0.ttf') format('truetype');}
+ 
+  
+@font-face {font-family: 'URWGeometric-Light';src: url('/webfonts/30C2E3_4_0.eot');src: url('/webfonts/30C2E3_4_0.eot?#iefix') format('/embedded-opentype'),url('/webfonts/30C2E3_4_0.woff2') format('/woff2'),url('/webfonts/30C2E3_4_0.woff') format('woff'),url('/webfonts/30C2E3_4_0.ttf') format('truetype');}
+ 
