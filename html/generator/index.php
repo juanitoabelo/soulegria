@@ -30,9 +30,9 @@ foreach ($catList as $myCat) {
 	
 	$urlList[$p][] = array('loc' => THEFULLURL.'g/'.$myCat['DomainKey'].'/','lastmod' => date('Y-m-d\TH:i:s+00:00'),'changefreq' => 'daily','priority' => '0.9000');
 	
-	if (count($urlList[$p]) > 39999) {
-		$p++;
-	}
+	// if (count($urlList[$p]) > 39999) {
+	// 	$p++;
+	// }
 	
 }
 
@@ -48,9 +48,9 @@ foreach ($catList as $myCat) {
 		
 		$urlList[$p][] = array('loc' => THEFULLURL.'g/'.$myCat['DomainKey'].'/'.$myRegion['DomainKey'].'/','lastmod' => date('Y-m-d\TH:i:s+00:00'),'changefreq' => 'daily','priority' => '0.8667');
 		
-		if (count($urlList[$p]) > 39999) {
-			$p++;
-		}
+		// if (count($urlList[$p]) > 39999) {
+		// 	$p++;
+		// }
 		
 	}
 	
@@ -70,9 +70,9 @@ foreach ($catList as $myCat) {
 				
 				$urlList[$p][] = array('loc' => THEFULLURL.'g/'.$myCat['DomainKey'].'/'.$myCity['DomainKey'].'/','lastmod' => date('Y-m-d\TH:i:s+00:00'),'changefreq' => 'daily','priority' => '0.8334');
 		
-				if (count($urlList[$p]) > 39999) {
-					$p++;
-				}
+				// if (count($urlList[$p]) > 39999) {
+				// 	$p++;
+				// }
 				
 			}
 			
@@ -90,9 +90,9 @@ foreach ($premListings as $myListing) {
 	
 	$urlList[$p][] = array('loc' => $myListing['ListingURL'],'lastmod' => date('Y-m-d\TH:i:s+00:00'),'changefreq' => 'daily','priority' => '0.8000');
 
-	if (count($urlList[$p]) > 39999) {
-		$p++;
-	}
+	// if (count($urlList[$p]) > 39999) {
+	// 	$p++;
+	// }
 	
 }
 
@@ -103,9 +103,9 @@ foreach ($otherListings as $myListing) {
 	
 	$urlList[$p][] = array('loc' => $myListing['ListingURL'],'lastmod' => date('Y-m-d\TH:i:s+00:00'),'changefreq' => 'daily','priority' => '0.7500');
 
-	if (count($urlList[$p]) > 39999) {
-		$p++;
-	}
+	// if (count($urlList[$p]) > 39999) {
+	// 	$p++;
+	// }
 	
 }
 
@@ -120,9 +120,9 @@ foreach ($pageList as $myPage) {
 		
 		$urlList[$p][] = array('loc' => THEFULLURL.'f/'.$myPage['DomainKey'].'/','lastmod' => date('Y-m-d\TH:i:s+00:00',$tmpMod),'changefreq' => 'daily','priority' => '0.7000');
 
-		if (count($urlList[$p]) > 39999) {
-			$p++;
-		}
+		// if (count($urlList[$p]) > 39999) {
+		// 	$p++;
+		// }
 		
 	}
 	
@@ -135,9 +135,9 @@ foreach ($groupList as $myGroup) {
 	
 	$urlList[$p][] = array('loc' => THEFULLURL.'SearchTopicGroup/'.$myGroup['DomainKey'].'/','lastmod' => date('Y-m-d\TH:i:s+00:00'),'changefreq' => 'daily','priority' => '0.6000');
 
-	if (count($urlList[$p]) > 39999) {
-		$p++;
-	}
+	// if (count($urlList[$p]) > 39999) {
+	// 	$p++;
+	// }
 	
 	// get topic pages 
 	$topicList = $searchTopic->searchTopicByGroup($myGroup['TopicGroupID']);
@@ -148,9 +148,9 @@ foreach ($groupList as $myGroup) {
 		
 		$urlList[$p][] = array('loc' => THEFULLURL.'SearchResult/q/'.$domainKey.'/','lastmod' => date('Y-m-d\TH:i:s+00:00'),'changefreq' => 'daily','priority' => '0.6000');
 
-		if (count($urlList[$p]) > 39999) {
-			$p++;
-		}
+		// if (count($urlList[$p]) > 39999) {
+		// 	$p++;
+		// }
 		
 	}
 	
@@ -163,9 +163,9 @@ foreach ($feedList as $myFeed) {
 	
 	$urlList[$p][] = array('loc' => THEFULLURL.'Feed/'.$myFeed['DomainKey'].'/','lastmod' => date('Y-m-d\TH:i:s+00:00'),'changefreq' => 'daily','priority' => '0.5000');
 
-	if (count($urlList[$p]) > 39999) {
-		$p++;
-	}
+	// if (count($urlList[$p]) > 39999) {
+	// 	$p++;
+	// }
 	
 }
 
@@ -176,15 +176,35 @@ foreach ($articleList as $myArticle) {
 	
 	$urlList[$p][] = array('loc' => THEFULLURL.'FeedItem/'.$myArticle['DomainKey'].'/','lastmod' => date('Y-m-d\TH:i:s+00:00'),'changefreq' => 'daily','priority' => '0.4000');
 
-	if (count($urlList[$p]) > 39999) {
-		$p++;
-	}
+	// if (count($urlList[$p]) > 39999) {
+	// 	$p++;
+	// }
 	
 }
+
+
+
+
+
+// New Way of getting the count of pages 
+$initialSitemapPageCount = count($urlList[$p]) / 20000;
+$urlListSiteMapFileCount = array();
+if($initialSitemapPageCount > 0){
+
+	for ($x = 0; $x <= $initialSitemapPageCount; $x++) {
+		 //echo "The number is: $x <br>";
+		 $urlListSiteMapFileCount[$x] = $x;
+		$p++;
+	  }
+} // end of else
+
+
 
 // do we have multiple pages ? if so main file is an index
 if ($p > 0) {
 	
+	$tmpInnerCtr = 0;
+
 	$xml = '<?xml version="1.0" encoding="UTF-8"?>
 <?xml-stylesheet type="text/xsl" href="'.THEFULLURL.'generator/style/mods/sitemap.xsl"?>
 <sitemapindex
@@ -194,57 +214,80 @@ if ($p > 0) {
             http://www.sitemaps.org/schemas/sitemap/0.9
             http://www.sitemaps.org/schemas/sitemap/0.9/siteindex.xsd">
             ';
-            
-    foreach ($urlList as $uKey => $uVal) {
-	    
-	    $tmp = $uKey + 1;
-	    
-	    $tmpFileName = 'sitemap'.$tmp.'.xml';
-	    $tmpLastMod = date('Y-m-d\TH:i:s+00:00');
-	    
-	    $xmlTmp = '<?xml version="1.0" encoding="UTF-8"?>
-<?xml-stylesheet type="text/xsl" href="'.THEFULLURL.'generator/style/mods/sitemap.xsl"?>
-<urlset
-      xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-      xmlns:xhtml="http://www.w3.org/1999/xhtml"
-      xsi:schemaLocation="
-            http://www.sitemaps.org/schemas/sitemap/0.9
-            http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">';
+        
+			// First Loop according to the number of XML File to generate
+			foreach ($urlListSiteMapFileCount as $uKey => $uVal) {
+				
+				$tmp = $uKey + 1;
+				
+				$tmpFileName = 'sitemap'.$tmp.'.xml';
+				$tmpLastMod = date('Y-m-d\TH:i:s+00:00');
+				$pageCount = 0;
+				$totalPageLinks = 0;
+
+
+					// create each page now : 2nd Loop
+					foreach ($urlList[$uKey] as $myURL) {
+						$totalPageLinks++;
+						if($pageCount < 20000){
+							$pageCount++;
+
+							if($pageCount==1){
+								// Start of generating the inner sitemap files like sitemap1.xml and on
+								$xmlTmp = '<?xml version="1.0" encoding="UTF-8"?>
+								<?xml-stylesheet type="text/xsl" href="'.THEFULLURL.'generator/style/mods/sitemap.xsl"?>
+								<urlset
+									xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+									xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+									xmlns:xhtml="http://www.w3.org/1999/xhtml"
+									xsi:schemaLocation="
+											http://www.sitemaps.org/schemas/sitemap/0.9
+											http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">';
+							}
+							
+							// List all 20000 page links on the sitemap
+							$xmlTmp .= '<url>
+											<loc>'.$myURL['loc'].'</loc>
+											<lastmod>'.$myURL['lastmod'].'</lastmod>
+											<changefreq>'.$myURL['changefreq'].'</changefreq>
+											<priority>'.$myURL['priority'].'</priority>
+										</url>
+										';
+
+							// Reset the content of xmlTemp
+							if( $pageCount == 20000 || count($urlList[$uKey]) == $totalPageLinks ){	
+								$xmlTmp .= '</urlset>';
+								$tmpInnerCtr++;
+								$tmpInnerFileName = 'sitemap'.$tmpInnerCtr.'.xml';
+								$fp = fopen('../sitemaps/'.$tmpInnerFileName, 'wb');
+								fwrite($fp, $xmlTmp);
+								fclose($fp);
+								chmod('../sitemaps/'.$tmpInnerFileName, 0777);  //changed to add the zero
+								// End of generating the inner sitemap files like sitemap1.xml and on
+								$xmlTmp = "";	
+								$pageCount = 0;
+								//break;
+							}
+						} // end of the First If condition
+
+					} // End of 2nd Loop
+
+							
+					// Listing the numbers of sitemap on the main sitemap.xml
+					$xml .= '<sitemap>
+								<loc>'.THEFULLURL.'sitemaps/'.$tmpFileName.'</loc>
+								<lastmod>'.$tmpLastMod.'</lastmod>
+							</sitemap>
+							';   
+			} // end of First Loop
 	
-		// create each page now
-		foreach ($urlList[$uKey] as $myURL) {
-			
-			$xmlTmp .= '<url>
-	       <loc>'.$myURL['loc'].'</loc>
-	       <lastmod>'.$myURL['lastmod'].'</lastmod>
-	       <changefreq>'.$myURL['changefreq'].'</changefreq>
-	       <priority>'.$myURL['priority'].'</priority>
-	  </url>
-	  ';
-			
-		}
-		
-		$xmlTmp .= '</urlset>';
-		
-		$fp = fopen('../'.$tmpFileName, 'wb');
-		fwrite($fp, $xmlTmp);
-		fclose($fp);
-		
-		$xml .= '<sitemap>
-	<loc>'.THEFULLURL.$tmpFileName.'</loc>
-	<lastmod>'.$tmpLastMod.'</lastmod>
-</sitemap>
-';
-	    
-    }
     
     $xml .= '</sitemapindex>';
     
     $fp = fopen('../sitemap.xml', 'wb');
 	fwrite($fp, $xml);
 	fclose($fp);
-	
+	chmod('../sitemap.xml', 0777);  //changed to add the zero
 } else {
 	
 	$xml = '<?xml version="1.0" encoding="UTF-8"?>
@@ -262,12 +305,12 @@ if ($p > 0) {
 	foreach ($urlList[0] as $myURL) {
 		
 		$xml .= '<url>
-       <loc>'.$myURL['loc'].'</loc>
-       <lastmod>'.$myURL['lastmod'].'</lastmod>
-       <changefreq>'.$myURL['changefreq'].'</changefreq>
-       <priority>'.$myURL['priority'].'</priority>
-  </url>
-  ';
+					<loc>'.$myURL['loc'].'</loc>
+					<lastmod>'.$myURL['lastmod'].'</lastmod>
+					<changefreq>'.$myURL['changefreq'].'</changefreq>
+					<priority>'.$myURL['priority'].'</priority>
+				</url>
+				';
 		
 	}
 	
